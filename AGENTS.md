@@ -46,10 +46,11 @@ python3 tools/validate_catalog.py
 python3 -m py_compile tools/validate_pack.py tools/validate_catalog.py tools/build_catalog.py
 ```
 
-## Open decisions for the owner
+## Decisions (owner-approved 2026-12-21)
 
-- Repository visibility and final name.
-- Hosting/domain for the public site.
-- Storage/CDN and auth provider for moderated uploads.
-- Whether submissions open to everyone at launch or start invite-only.
-- Code licence for this repository; pack licences remain per-pack.
+- **Visibility:** private now, public at launch. Name stays `Hanami-Shimeji`.
+- **Hosting/domain:** GitHub Pages or Cloudflare Pages on a free subdomain first; custom domain only at public launch.
+- **Download storage:** GitHub Releases for pack ZIPs in v1; move to object storage/CDN (e.g. Cloudflare R2) when uploads open. No pack ZIPs in git history.
+- **Uploads:** invite-only, moderated submissions at launch — never direct-to-public. Open to everyone only once moderation is proven. Auth/moderation provider (Cloudflare Pages + R2 + D1/Workers, or Supabase) is chosen when the submission API is built, not before.
+- **Licence:** MIT for the site/tooling code (see `LICENSE`). Pack licences remain per-pack, with mandatory author/source/rights metadata and a takedown path.
+- **First packs:** two separate Shimeji packs of Omen from Valorant — `omen-chibi` (chibi Omen) and `omen-cat` (cat Omen: black cat, purple hood/cape, tail, wool ball in the default pose). These are the pipeline test packs; neither is published yet.

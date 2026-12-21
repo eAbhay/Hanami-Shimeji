@@ -38,15 +38,19 @@ Uploads must not publish directly, and uploaded ZIPs must not be committed strai
 
 The existing Muse Shimeji Pack Maker is a private, zero-drawing creation interface: parametric original characters, or one uploaded image transformed as a whole. Recognisable anime/game characters need a different pipeline: locked master reference, character bible, per-pose generation/editing, cleanup, alignment and QA. That costs tokens/compute per pack and can drift in identity, outfit, proportions or accessories. Keeping it agentic/private avoids per-visitor cost, abuse and low-quality public generation.
 
-## Hosting options
+## Hosting and storage (decided 2026-12-21)
 
-The catalogue site is static and can start on GitHub Pages, Cloudflare Pages, Netlify or Vercel.
+The catalogue site is static. It starts on GitHub Pages or Cloudflare Pages on a free subdomain; a custom domain comes only at public launch. The repo stays private until then.
 
-Recommended growth path:
+Growth path:
 
-1. **V1:** static site + `data/catalog.json`; downloads from GitHub Releases or object storage.
-2. **V2:** object storage/CDN for ZIPs and previews; catalogue generated from approved pack metadata.
-3. **V3:** submission API with auth, quarantine bucket, validation worker and moderation queue. Cloudflare Pages + R2 + D1/Workers or Supabase are natural fits; choose based on cost and account preference.
+1. **V1:** static site + `data/catalog.json`; pack ZIP downloads from GitHub Releases.
+2. **V2:** object storage/CDN (e.g. Cloudflare R2) for ZIPs and previews; catalogue generated from approved pack metadata.
+3. **V3:** invite-only, moderated submission API with auth, quarantine bucket, validation worker and moderation queue. Cloudflare Pages + R2 + D1/Workers or Supabase are the candidate stacks; the provider is chosen when V3 is built. Submissions open to everyone only once moderation is proven.
+
+## First packs
+
+Two separate packs of Omen from Valorant are the pipeline test: `omen-chibi` (chibi Omen) and `omen-cat` (cat Omen — black cat, purple hood/cape, tail, wool ball in the default pose). Each must pass the full pack quality bar in `AGENTS.md` before publishing, with per-pack rights metadata (fan-work basis, attribution, takedown path).
 
 ## Caveats
 
