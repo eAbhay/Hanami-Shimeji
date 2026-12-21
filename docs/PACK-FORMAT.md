@@ -53,6 +53,20 @@ A full-quality Hanami Shimeji pack should provide all 46 classic frames. The imp
 
 Abilities in Hanami follow the frames: wall climbing needs 12–14, ceiling needs 23–25, sitting needs 11, sleeping/sprawling needs 21.
 
+### Swing frames (7–10) direction rule
+
+Hanami shows the dragged swing as `[9, 7, 1, 8, 10]` — far left, left,
+centre, right, far right (relative to the cursor). So the body must hang
+on the **left** of the grip point in shime7 and shime9, and on the
+**right** of the grip point in shime8 and shime10, while still facing
+left. The far ends are shime9 (left) and shime10 (right): they get the
+biggest pendulum tilt; shime7 and shime8 get the smaller tilt. (Do not
+treat 7→10 as one left-to-right sequence — that puts the biggest tilts
+on the wrong frames and makes left/right swing look the same.) The grip
+point (scruff/cape knot) must sit at the **same coordinates in every
+held frame** (5–10), at x = canvas centre near the top (128,16 on a
+256 canvas), or the pet jumps under the cursor when the frame changes.
+
 ## Anchors
 
 Anchors are the contact points Hanami places on floors, walls and ceilings.
@@ -71,6 +85,18 @@ Scale anchors proportionally for larger canvases, or provide `hanami-pet.json` w
 Optional. Use it when the pack's frame meanings or anchors differ from the default table. It sits next to the images and contains a `PetMapping`: named animations (`stand`, `walk`, `run`, `sit`, `sitLookUp`, `sprawl`, `sleep`, `fall`, `bounce`, `grabWall`, `climbWallUp`, `climbWallDown`, `grabCeiling`, `climbCeiling`, `resist`, `jump`, `sitDangle`, `wave`, `fidget1`–`fidget4`), each a list of poses with `frame`, `ticks`, `anchorX`, `anchorY`, `vx`, `vy`, optional `mirror` and `twin`, plus a five-frame `swing` list and `imagePixels`.
 
 Hanami reads `hanami-pet.json` first, then a pack's `conf/actions.xml`, then the default Shimeji-ee numbering. Published packs should not rely on `behaviors.xml`; Hanami does not run pack behaviour scripts.
+
+### Pack size
+
+Hanami sizes a pet by the **visible height of its stand frame**
+(`PetSize.TargetHeight` = 100 px on screen at 100% size), not by canvas
+size — so shrinking frame content inside the canvas does **not** make
+the pet smaller in Hanami; it is normalised back. A pack that should
+display smaller than a humanoid (e.g. a cat at 40%) declares
+`"scale": 0.4` in `hanami-pet.json`. Current Hanami ignores unknown
+fields, so this takes effect once Hanami reads a pack scale factor;
+until then the declared value documents intent and other Shimeji apps
+see the smaller in-canvas art.
 
 ## Catalogue metadata
 
