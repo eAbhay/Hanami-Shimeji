@@ -131,7 +131,7 @@ Poses adapted to a biped chibi (arms/legs, not paws).
 | 40–43 | stretch/shake/run | Big arm stretch; shake with fluffed cape; run crouch; run stride (Hanami `run` candidate). |
 | 44–46 | idle/sleep/wake | Head-tilt stand; curled sleep under cape (Hanami `sleep`); wake stretch stand. |
 
-## Stage 1 status
+## Status
 
 - [x] Character bible (this file)
 - [x] Master reference sheet (`src/master-reference.png`) — front stand,
@@ -139,7 +139,13 @@ Poses adapted to a biped chibi (arms/legs, not paws).
 - [x] Core frames shime1–shime10 (`src/frames/`, sliced from pose sheet
   by `src/process_frames.py`)
 - [x] Contact sheet (`preview-contact-sheet.png`) + visual QA
-- [ ] Owner approval before frames 11–46
+- [x] Owner approval of Stage 1 (2026-12-21), including the lighter
+  lavender hood — do not deepen/recolour; match Stage 1 palette exactly
+- [x] Stage 2 frames shime11–shime46 (four pose-group sheets,
+  `src/process_frames_{11_19,20_28,29_37,38_46}.py`)
+- [x] Full contact sheet, preview GIF/PNG, `dist/Omen-Chibi.zip` with
+  custom-anchor `hanami-pet.json` (`src/build_pack.py`), validation
+- [ ] Owner approval to publish (pack.json/catalogue/release not created)
 
 Stage 1 QA notes (2026-12-21): identity holds across master sheet and all
 10 frames — exactly three cyan slits in every frame, no cat ears/tail/
@@ -159,3 +165,27 @@ as a generation reference — never publish it.
 `tools/validate_pack.py` passes the 10-frame set (256×256, frames 1–10)
 with the expected "not a full 46-frame pack" warning;
 `tools/validate_catalog.py` passes (1 pack, omen-cat).
+
+Stage 2 QA notes (2026-12-21): all 46 frames transparent 256×256;
+`tools/validate_pack.py --full` passes (climb/ceiling/sit/sleep, custom
+mapping warning expected); `tools/validate_catalog.py` passes (1 pack,
+omen-cat — chibi not catalogued yet). ZIP `dist/Omen-Chibi.zip`
+2,152,769 bytes, sha256
+`6cabf614806424b8a5a7b3699f14a523361fcce651cd1004bda17d507da8531c`,
+layout `img/Omen Chibi/shime1..46.png` + `hanami-pet.json` (wall grip
+x=24, ceiling grip 128,8, windowsill seat 128,155, sleep=45, wave=29,
+fidgets 40/41/42/46, explicit jump/sitDangle). Ceiling 23–25 are
+both-hands overhead grip with hanging body and leg-swing phases (25
+mirrored in processing so phases swing opposite). Windowsill 30–33 are
+side-profile edge sits, hood tops identical at y=6, bbox bottoms
+250/252/249/249 — no vertical jump between phases; seat anchor 155.
+Green fringe: 0 measured in frames 11–46; 13 fringe pixels total remain
+across Stage 1 frames 1–6 at a strict threshold. Known quirks: sit 11
+is 176px and sit-look-up 26 is 172px (slightly small vs standing 209);
+21 reads as compact curled sleep rather than stretched sprawl; 34/40/46
+show one arm in side profile (far arm hidden); 38 face-down splat hides
+the slits (ground contact); 39 reads slightly front-sit-like; 42 is
+edge-to-edge wide with ~1px wispy cape tip clipped per side; 16 wall
+slide cape tip at y=1; 36 pull-up is narrow side profile with slight
+leg kick; 37 faces right toward the ledge (omen-cat convention).
+Awaiting owner approval to publish.
