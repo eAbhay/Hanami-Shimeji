@@ -35,8 +35,8 @@ python3 tools/validate_pack.py path/to/pack.zip
 
 ## Status
 
-Scaffold only. No packs are published yet and uploads are not open.
+First pack published: **Omen Cat** v1.0.0 (see `packs/omen-cat/`). Uploads are not open yet.
 
 Decisions locked in on 2026-12-21: private repo until public launch; GitHub/Cloudflare Pages on a free subdomain first (custom domain at launch); pack ZIPs on GitHub Releases in v1, object storage/CDN later; invite-only moderated submissions at launch; MIT for the site/tooling code, per-pack licences for packs. See `AGENTS.md` and `docs/ARCHITECTURE.md`.
 
-First packs in production: **Omen (chibi)** and **Omen (cat)** from Valorant — two separate Shimeji packs.
+**Omen Cat** is published; **Omen (chibi)** is next — two separate Shimeji packs of Omen from Valorant.
