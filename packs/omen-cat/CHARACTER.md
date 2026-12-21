@@ -6,10 +6,11 @@ Games. Publishing needs per-pack rights metadata (author, character/source,
 rights holder, licence/permission basis, attribution, takedown path) per
 `docs/SUBMISSIONS.md` — that metadata is in `pack.json` (fan-work-policy basis).
 
-`src/` is working material (reference sheets, pose sheets, sliced frames).
-It is not published pack content and must not be bundled into a release ZIP.
-Published content will be the final `shime1.png`–`shime46.png` set plus
-`pack.json` metadata, once all frames pass the quality bar in `AGENTS.md`.
+`src/` holds the reproducible build source (reference sheets, pose sheets,
+processing scripts and the final sliced `src/frames/shime1.png`–`shime46.png`),
+committed so the release ZIP can be rebuilt in CI (`src/build_pack.py`).
+Only the frames and generated `hanami-pet.json` go into the release ZIP; the
+rest of `src/` is never bundled.
 
 ## Locked design
 

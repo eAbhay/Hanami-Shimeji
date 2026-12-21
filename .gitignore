@@ -8,3 +8,6 @@ dist/
 tmp/
 *.zip
 !packs/**/preview.zip
+
+# build byproducts
+packs/*/preview-contact-shime*.png

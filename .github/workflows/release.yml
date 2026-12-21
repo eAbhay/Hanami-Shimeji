@@ -1,0 +1,89 @@
+name: Release pack
+
+on:
+  workflow_dispatch:
+    inputs:
+      pack:
+        description: Pack slug (directory under packs/), e.g. omen-cat
+        required: true
+        type: string
+      version:
+        description: Version, must equal packs/<slug>/pack.json version, e.g. 1.0.0
+        required: true
+        type: string
+      prerelease:
+        description: Publish as a pre-release (beta)
+        required: true
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ inputs.pack }}-${{ inputs.version }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      PACK: ${{ inputs.pack }}
+      VERSION: ${{ inputs.version }}
+      PRERELEASE: ${{ inputs.prerelease }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Sanity-check inputs
+        run: |
+          [[ "$PACK" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || { echo "bad pack slug"; exit 1; }
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "bad version (want X.Y.Z)"; exit 1; }
+
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install Pillow
+
+      - name: Version must match pack.json
+        run: python3 tools/release_prep.py check "$PACK" "$VERSION"
+
+      - name: Refuse to overwrite a stable release
+        run: |
+          TAG="${PACK}-v${VERSION}"
+          if gh api "repos/${GITHUB_REPOSITORY}/releases/tags/${TAG}" > existing.json 2>/dev/null; then
+            if [ "$(jq -r .prerelease existing.json)" != "true" ]; then
+              echo "::error::Release ${TAG} exists and is not a pre-release; refusing to modify it."
+              exit 1
+            fi
+            echo "Existing pre-release ${TAG} found; will update it."
+          fi
+
+      - name: Build ZIP and previews from source
+        run: python3 "packs/${PACK}/src/build_pack.py"
+
+      - name: Validate pack (all 46 frames)
+        run: |
+          ZIP=$(python3 tools/release_prep.py assets "$PACK" | head -1 | cut -f1)
+          python3 tools/validate_pack.py --full "$ZIP"
+
+      - name: Built ZIP must match catalogue SHA-256
+        run: |
+          ZIP=$(python3 tools/release_prep.py assets "$PACK" | head -1 | cut -f1)
+          python3 tools/release_prep.py verify "$PACK" "$ZIP"
+
+      - name: Create or update release
+        run: |
+          TAG="${PACK}-v${VERSION}"
+          TITLE=$(python3 tools/release_prep.py title "$PACK" "$PRERELEASE")
+          python3 tools/release_prep.py notes "$PACK" "$PRERELEASE" > notes.md
+          FLAG=""; [ "$PRERELEASE" = "true" ] && FLAG="--prerelease"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "$TITLE" --notes-file notes.md --prerelease="$PRERELEASE"
+          else
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TITLE" --notes-file notes.md $FLAG
+          fi
+          python3 tools/release_prep.py assets "$PACK" | while IFS=$'\t' read -r path name; do
+            cp "$path" "$RUNNER_TEMP/$name"
+            gh release upload "$TAG" "$RUNNER_TEMP/$name" --clobber
+          done
+          gh release view "$TAG" --json url,isPrerelease,assets --jq '{url,isPrerelease,assets:[.assets[]|{name,size}]}'
