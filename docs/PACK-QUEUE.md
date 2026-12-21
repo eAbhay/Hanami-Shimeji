@@ -6,9 +6,11 @@ bible, master reference, all 46 frames, contact sheet, preview GIF,
 validated ZIP with custom anchors. The owner only approves the FINAL
 pack (or requests changes) before anything is pushed/published for
 that pack: no catalogue entry, no release, no source commit before
-that approval. Razor starts the next queued pack automatically after
-presenting a final, without asking first; pause the queue if two
-finals are awaiting approval, or when the owner says stop.
+that approval. Finals are NOT announced in chat (owner checks the
+Shimeji Pack Queue UI himself from time to time); razor updates the
+UI status + bundle silently. Razor starts the next queued pack
+automatically after finishing one, without asking first; pause the
+queue if two finals are awaiting approval, or when the owner says stop.
 
 Publishing route (owner-chosen 2026-12-22): razor's GitHub connector
 only pushes text, so finished bundles accumulate in one drop folder
@@ -26,11 +28,11 @@ attribution per pack. Cat variants only where marked.
 ## Done / awaiting final approval
 
 - [x] omen-cat — beta release published
-- [x] omen-chibi — beta release published
+- [ ] omen-chibi — final presented 2026-12-21, awaiting publish/tweak
 
 ## Queue (confirmed 2026-12-22, owner additions appended; UI: Shimeji Pack Queue space)
 
-1. [x] jett-chibi — Valorant (beta release published)
+1. [ ] jett-chibi — Valorant
 2. [ ] sage-chibi — Valorant
 3. [ ] killjoy-chibi — Valorant (turret/alarmbot extras)
 4. [ ] reyna-chibi — Valorant
