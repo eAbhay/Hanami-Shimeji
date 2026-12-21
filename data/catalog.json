@@ -1,7 +1,205 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:50:08Z",
+  "generatedAt": "2026-12-21T19:37:57Z",
   "packs": [
+    {
+      "schemaVersion": 1,
+      "slug": "jett-chibi",
+      "name": "Jett Chibi",
+      "description": "Jett from Valorant as a chibi with white high ponytail, teal wind jacket and kunai. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, dash with wind swirls, sprawl and sleep.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Jett",
+        "source": "Valorant",
+        "rightsHolder": "Riot Games",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Jett and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+      "version": "1.0.0",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/Jett-Chibi.zip",
+        "sha256": "3e537404225b7c35314535b355acdf7c50d633ecf2449d622f4bdb52477fcc83",
+        "sizeBytes": 2222760
+      },
+      "tags": [
+        "jett",
+        "valorant",
+        "chibi",
+        "anime",
+        "game"
+      ],
+      "publishedAt": "2026-12-21T19:10:26Z",
+      "updatedAt": "2026-12-21T19:10:26Z"
+    },
+    {
+      "schemaVersion": 1,
+      "slug": "omen-chibi",
+      "name": "Omen Chibi",
+      "description": "Omen from Valorant as a chibi in a lavender-purple hood and cloak, three glowing cyan slits in a black face void. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, sprawl and sleep.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Omen",
+        "source": "Valorant",
+        "rightsHolder": "Riot Games",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Omen and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+      "version": "1.0.0",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/Omen-Chibi.zip",
+        "sha256": "4c2e0beed9257af5ce597931d427546ac10bd168aa8c17d409cce76d5f9c6d0e",
+        "sizeBytes": 2152769
+      },
+      "tags": [
+        "omen",
+        "valorant",
+        "chibi",
+        "anime",
+        "game"
+      ],
+      "publishedAt": "2026-12-21T19:02:47Z",
+      "updatedAt": "2026-12-21T19:02:47Z"
+    },
     {
       "schemaVersion": 1,
       "slug": "omen-cat",

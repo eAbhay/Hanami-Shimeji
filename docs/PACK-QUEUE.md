@@ -1,0 +1,52 @@
+# Shimeji pack queue
+
+Owner-approved automation flow (2026-12-22): razor works this queue
+one pack at a time, full pipeline with no stage gates — character
+bible, master reference, all 46 frames, contact sheet, preview GIF,
+validated ZIP with custom anchors. The owner only approves the FINAL
+pack (or requests changes) before anything is pushed/published for
+that pack: no catalogue entry, no release, no source commit before
+that approval. Razor starts the next queued pack automatically after
+presenting a final, without asking first; pause the queue if two
+finals are awaiting approval, or when the owner says stop.
+
+Publishing route (owner-chosen 2026-12-22): razor's GitHub connector
+only pushes text, so finished bundles accumulate in one drop folder
+(`~/workspace/your_files/shimeji-bundles/`, repo-mirroring paths,
+also zipped as `shimeji-bundles.zip`). Owner unzips into the repo
+root, runs `python3 tools/publish_bundles.py --write --release`
+(reads every packs/*/pack.json, rebuilds+validates ZIPs, rebuilds
+catalogue, creates missing beta releases, skips existing/stable),
+then commits and pushes himself.
+
+Default style: chibi (like omen-chibi), 256x256, facing left,
+side-profile windowsill sit, both-hands ceiling hang, fan-work
+attribution per pack. Cat variants only where marked.
+
+## Done / awaiting final approval
+
+- [x] omen-cat — beta release published
+- [x] omen-chibi — beta release published
+
+## Queue (confirmed 2026-12-22, owner additions appended; UI: Shimeji Pack Queue space)
+
+1. [x] jett-chibi — Valorant (beta release published)
+2. [ ] sage-chibi — Valorant
+3. [ ] killjoy-chibi — Valorant (turret/alarmbot extras)
+4. [ ] reyna-chibi — Valorant
+5. [ ] chamber-chibi — Valorant
+6. [ ] gekko-chibi — Valorant (Wingman cameo extras)
+7. [ ] neon-chibi — Valorant
+8. [ ] yoru-chibi — Valorant
+9. [ ] gojo-chibi — Jujutsu Kaisen
+10. [ ] anya-chibi — Spy x Family
+11. [ ] luffy-chibi — One Piece
+12. [ ] pikachu — Pokemon (quadruped, cat-pipeline style)
+13. [ ] frieren-chibi — Frieren: Beyond Journey's End
+14. [ ] fern-chibi — Frieren: Beyond Journey's End
+15. [ ] stark-chibi — Frieren: Beyond Journey's End
+16. [ ] deku-final-chibi — My Hero Academia (final form)
+17. [ ] bakugo-chibi — My Hero Academia
+18. [ ] todoroki-chibi — My Hero Academia
+19. [ ] ochaco-chibi — My Hero Academia
+20. [ ] all-might-chibi — My Hero Academia
