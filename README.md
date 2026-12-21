@@ -1,0 +1,38 @@
+# Hanami Shimeji 🌸
+
+A catalogue/glossary of Shimeji desktop-pet packs for **Hanami**, Abhay's Windows live-wallpaper app with desktop pets.
+
+This repo is separate from Hanami on purpose:
+
+- **Hanami** is the Windows app: wallpaper, screensaver and the pet runtime.
+- **Hanami Shimeji** is the pack catalogue: previews, credits, downloads, pack-format docs and submission rules.
+- **Creation stays private/agentic** for the owner through Muse/Claude Code, because anime/game-character pose generation costs tokens and needs consistency QA. The public site does not generate packs for visitors.
+
+## What is here
+
+- `index.html`, `assets/` — static catalogue site; no build step.
+- `data/catalog.json` — generated catalogue index consumed by the site and, later, Hanami.
+- `packs/` — one metadata folder per published pack.
+- `schemas/` — JSON Schemas for pack metadata and the catalogue.
+- `tools/` — pack/catalogue validation and catalogue generation.
+- `docs/` — architecture, pack format, Hanami integration and submission policy.
+- `AGENTS.md` — instructions for Claude Code and other agents working in this repo.
+
+## Run locally
+
+```bash
+python3 -m http.server 8765
+```
+
+Then open <http://localhost:8765/>.
+
+## Validate
+
+```bash
+python3 tools/validate_catalog.py
+python3 tools/validate_pack.py path/to/pack.zip
+```
+
+## Status
+
+Scaffold only. No packs are published yet, uploads are not open, and the downloadable ZIP storage/hosting decision is still open. See `docs/ARCHITECTURE.md`.

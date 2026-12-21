@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanami Shimeji — desktop-pet pack catalogue</title>
+  <meta name="description" content="Browse and download Shimeji desktop-pet packs made for Hanami.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="./" aria-label="Hanami Shimeji home">
+        <span class="brand-mark" aria-hidden="true">🌸</span>
+        <span>Hanami Shimeji</span>
+      </a>
+      <div class="nav-links">
+        <a href="#catalogue">Catalogue</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#submissions">Submissions</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Desktop pets for Hanami</p>
+        <h1>Little companions, catalogued properly.</h1>
+        <p class="lede">Browse Shimeji packs made for Hanami's desktop pets: animated previews, artist credits, licence notes, capability badges and downloads that import without repair.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#catalogue">Browse packs</a>
+          <a class="button" href="#how-it-works">How creation works</a>
+        </div>
+        <dl class="stats" aria-label="Catalogue statistics">
+          <div><dt id="stat-packs">0</dt><dd>published packs</dd></div>
+          <div><dt>46</dt><dd>classic frames</dd></div>
+          <div><dt>Hanami</dt><dd>native import</dd></div>
+        </dl>
+      </div>
+
+      <div class="stage" aria-label="Illustration of a desktop pet walking along a window">
+        <div class="window-bar"><span></span><span></span><span></span></div>
+        <div class="stage-sky">
+          <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span>
+          <span class="petal p4"></span><span class="petal p5"></span>
+          <div class="pet" aria-hidden="true">
+            <div class="pet-ear left"></div><div class="pet-ear right"></div>
+            <div class="pet-face"><span class="eye"></span><span class="eye"></span><span class="mouth"></span></div>
+            <div class="pet-body"></div><div class="pet-tail"></div>
+          </div>
+          <div class="taskbar"><span></span><span></span><span></span><span class="wide"></span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="catalogue" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Glossary</p>
+          <h2>Pack catalogue</h2>
+        </div>
+        <p>Every published pack is checked for Hanami import, frame completeness, credits and licence metadata before it appears here.</p>
+      </div>
+
+      <form class="toolbar" id="toolbar">
+        <label class="search">
+          <span>Search</span>
+          <input id="search" type="search" placeholder="Character, series, author, tag…" autocomplete="off">
+        </label>
+        <label>
+          <span>Capability</span>
+          <select id="capability">
+            <option value="all">All packs</option>
+            <option value="climb">Climbs walls</option>
+            <option value="ceiling">Hangs from ceilings</option>
+            <option value="sit">Sits</option>
+            <option value="sleep">Sleeps</option>
+            <option value="full">Full 46 frames</option>
+          </select>
+        </label>
+        <label>
+          <span>Sort</span>
+          <select id="sort">
+            <option value="newest">Newest first</option>
+            <option value="name">Name A–Z</option>
+            <option value="author">Author A–Z</option>
+          </select>
+        </label>
+      </form>
+
+      <p id="result-count" class="result-count" role="status"></p>
+      <div id="packs" class="pack-grid" aria-live="polite"></div>
+      <div id="empty" class="empty" hidden>
+        <div class="empty-mark" aria-hidden="true">🌸</div>
+        <h3>No packs here yet</h3>
+        <p>The catalogue scaffold is ready. The first packs will appear after private creation, validation and rights review.</p>
+      </div>
+      <div id="error" class="empty error" hidden>
+        <h3>The catalogue could not load</h3>
+        <p>Please try again in a moment.</p>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section split">
+      <div>
+        <p class="eyebrow">Creation</p>
+        <h2>Made privately, published carefully.</h2>
+        <p>Anime and game-character packs are created through a private agentic workflow: lock a master reference, generate poses, clean and align frames, then validate the full 46-frame set. That keeps token costs and quality control with the owner instead of turning the public site into a generation machine.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Character bible</strong><span>Silhouette, outfit, palette, accessories and never-change details.</span></li>
+        <li><strong>Pose generation</strong><span>Stand, walk, fall, drag, sit, climb, ceiling, sleep and the classic extras.</span></li>
+        <li><strong>Hanami validation</strong><span>Transparent PNGs, shared canvas, anchors, required frames and import test.</span></li>
+        <li><strong>Catalogue publish</strong><span>Preview, credits, licence basis, checksum and download.</span></li>
+      </ol>
+    </section>
+
+    <section id="submissions" class="section callout">
+      <div>
+        <p class="eyebrow">Submissions</p>
+        <h2>Uploads will be moderated.</h2>
+        <p>Community packs are welcome in principle, but not as instant public uploads. Submissions need author and rights metadata, automated ZIP/pack validation, and human review before publishing.</p>
+      </div>
+      <a class="button" href="docs/SUBMISSIONS.md">Read the submission policy</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>Hanami Shimeji</span>
+    <span>Packs belong to their creators and rights holders. Check each pack's licence before sharing.</span>
+  </footer>
+
+  <dialog id="pack-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" aria-label="Close">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
