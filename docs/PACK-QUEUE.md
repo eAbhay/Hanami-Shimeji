@@ -10,13 +10,16 @@ that approval. Finals are NOT announced in chat (owner checks the
 Shimeji Pack Queue UI himself from time to time); razor updates the
 UI status + bundle silently. Razor starts the next queued pack
 automatically after finishing one, without asking first; pause the
-queue if two finals are awaiting approval, or when the owner says stop.
+queue if five finals are awaiting approval (owner raised cap 2026-12-22), or when the owner says stop.
 
 Publishing route (owner-chosen 2026-12-22): razor's GitHub connector
 only pushes text, so finished bundles accumulate in one drop folder
 (`~/workspace/your_files/shimeji-bundles/`, repo-mirroring paths,
-also zipped as `shimeji-bundles.zip`). Owner unzips into the repo
-root, runs `python3 tools/publish_bundles.py --write --release`
+also zipped as `shimeji-bundles.zip`, packs/ only — no docs/tools/
+readme in downloads; razor commits text updates himself). Owner runs
+`python3 tools/publish_bundles.py --zip <downloaded.zip> --write --release`
+from the repo root; the script merges only packs/ entries from the zip
+(any docs/tools/readme entries are ignored), then publishes
 (reads every packs/*/pack.json, rebuilds+validates ZIPs, rebuilds
 catalogue, creates missing beta releases, skips existing/stable),
 then commits and pushes himself.

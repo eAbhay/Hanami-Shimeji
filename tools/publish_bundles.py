@@ -9,6 +9,8 @@ Bundle layout (what razor drops in, owner unzips into repo root):
     packs/<slug>/preview.png|gif, preview-contact-sheet-full.png
 
 Usage:
+    python3 tools/publish_bundles.py --zip ~/Downloads/shimeji-bundles.zip --write --release
+                                                  # unzip bundle (packs/ only) into repo, then publish
     python3 tools/publish_bundles.py              # dry run: build+validate+report
     python3 tools/publish_bundles.py --write      # also fix pack.json sha/size, rebuild catalogue
     python3 tools/publish_bundles.py --write --release
@@ -24,8 +26,10 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import shutil
 import subprocess
 import sys
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,8 +53,39 @@ def main() -> int:
     ap.add_argument("--clobber", action="store_true", help="re-upload assets to existing pre-releases")
     ap.add_argument("--only", help="only this pack slug")
     ap.add_argument("--root", default=str(ROOT), help="repo root (default: script's repo)")
+    ap.add_argument("--zip", dest="zip_path", help="bundle zip to merge first (only packs/ entries are extracted; docs/tools/readme ignored)")
     args = ap.parse_args()
     root = Path(args.root).resolve()
+
+    if args.zip_path:
+        zpath = Path(args.zip_path).expanduser()
+        if not zpath.exists():
+            print(f"zip not found: {zpath}")
+            return 1
+        merged = skipped = 0
+        with zipfile.ZipFile(zpath) as zf:
+            for info in zf.infolist():
+                name = info.filename
+                if info.is_dir():
+                    continue
+                # Accept packs/... at zip root or nested under one folder.
+                parts = Path(name).parts
+                if "packs" not in parts:
+                    skipped += 1
+                    continue
+                rel = Path(*parts[parts.index("packs"):])
+                if ".." in rel.parts:
+                    skipped += 1
+                    continue
+                dest = root / rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                with zf.open(info) as src, open(dest, "wb") as out:
+                    shutil.copyfileobj(src, out)
+                merged += 1
+        print(f"merged {merged} pack files from {zpath.name} (ignored {skipped} non-pack entries)")
+        if not merged:
+            print("no packs/ entries in zip; nothing merged")
+            return 1
 
     pack_files = sorted((root / "packs").glob("*/pack.json"))
     if args.only:
