@@ -93,6 +93,11 @@ def hanami_pet_json():
                      (24, 16, 0, 0), (24, 4, -2, 0), (23, 4, -2, 0), (25, 4, -2, 0)]
     mapping = {
         "imagePixels": True,
+        # Pack size factor: frames are default (100%) size in-canvas;
+        # Hanami applies this scale on top of stand-height normalisation
+        # so the cat renders at 40% of a humanoid pet (v1.0.2+).
+        "scale": 0.4,
+        "swing": [9, 7, 1, 8, 10],
         "animations": {
             "grabWall": [pose(13, 250, 24, 256)],
             "climbWallUp": [pose(f, t, 24, 256, vx, vy) for f, t, vx, vy in climb_wall],
@@ -135,6 +140,11 @@ def main():
                       PACK / f"preview-contact-shime{lo}-{lo + 8}.png")
     contact_sheet(list(range(1, 47)), 8, PACK / "preview-contact-sheet-full.png")
     preview_gif(PACK / "preview.gif")
+    still = Image.new("RGB", (CANVAS, CANVAS), (38, 32, 54))
+    sit = Image.open(FRAMES / "shime11.png")
+    still.paste(sit, (0, 0), sit)
+    still.save(PACK / "preview.png", optimize=True)
+    print(f"preview png: {PACK / 'preview.png'}")
     build_zip(PACK / "dist" / "Omen-Cat.zip")
 
 

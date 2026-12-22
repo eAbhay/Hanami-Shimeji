@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "sage-chibi",
+  "name": "Sage Chibi",
+  "description": "Sage from Valorant as a chibi with a very long black ponytail, white and teal tunic and jade healing orbs. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, dash with orb swirls, sprawl and sleep.",
+  "author": {
+    "name": "Abhay Tomar",
+    "url": "https://github.com/eAbhay"
+  },
+  "character": {
+    "name": "Sage",
+    "source": "Valorant",
+    "rightsHolder": "Riot Games",
+    "original": false
+  },
+  "licence": {
+    "name": "Unofficial fan work, non-commercial",
+    "basis": "fan-work-policy"
+  },
+  "attribution": "Unofficial fan-made pack by Abhay Tomar. Sage and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+  "version": "1.0.0",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "capabilities": {
+    "climb": true,
+    "ceiling": true,
+    "sit": true,
+    "sleep": true
+  },
+  "preview": {
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview-contact-sheet-full.png"
+  },
+  "download": {
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/Sage-Chibi.zip",
+    "sha256": "aa1f2ccbd774d35a337c2cf95663c9c944bda458841f57ad937c97dd5680c38b",
+    "sizeBytes": 2068952
+  },
+  "tags": [
+    "sage",
+    "valorant",
+    "chibi",
+    "anime",
+    "game"
+  ],
+  "publishedAt": "2026-12-21T19:40:56Z",
+  "updatedAt": "2026-12-21T19:40:56Z"
+}

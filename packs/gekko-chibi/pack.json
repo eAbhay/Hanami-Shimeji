@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "slug": "gekko-chibi",
+  "name": "Gekko Chibi",
+  "description": "Gekko from Valorant as a chibi with lime-green swept-up hair, green vest with creature pouch, purple tee and brown plaid pants. Wingman is with him in every frame — beside him on the floor, clinging to his leg while held/swinging and on the ceiling, riding his back up walls, sitting beside him on window edges — with Dizzy curled up for sleep and Mosh cameos in idle frames. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, trot carrying Wingman overhead, dash, sprawl and sleep.",
+  "author": {
+    "name": "Abhay Tomar",
+    "url": "https://github.com/eAbhay"
+  },
+  "character": {
+    "name": "Gekko",
+    "source": "Valorant",
+    "rightsHolder": "Riot Games",
+    "original": false
+  },
+  "licence": {
+    "name": "Unofficial fan work, non-commercial",
+    "basis": "fan-work-policy"
+  },
+  "attribution": "Unofficial fan-made pack by Abhay Tomar. Gekko, Wingman, Dizzy, Mosh and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+  "version": "1.0.1",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "capabilities": {
+    "climb": true,
+    "ceiling": true,
+    "sit": true,
+    "sleep": true
+  },
+  "preview": {
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview-contact-sheet-full.png"
+  },
+  "download": {
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/Gekko-Chibi.zip",
+    "sha256": "4ec48dcf63bfd0d35d81f2390a71c7e00960e21798d1c99535c82526329de006",
+    "sizeBytes": 1846854
+  },
+  "tags": [
+    "gekko",
+    "wingman",
+    "dizzy",
+    "mosh",
+    "valorant",
+    "chibi",
+    "anime",
+    "game"
+  ],
+  "publishedAt": "2026-12-22T10:36:46Z",
+  "updatedAt": "2026-12-22T11:01:07Z"
+}

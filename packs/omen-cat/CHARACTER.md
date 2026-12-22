@@ -6,11 +6,10 @@ Games. Publishing needs per-pack rights metadata (author, character/source,
 rights holder, licence/permission basis, attribution, takedown path) per
 `docs/SUBMISSIONS.md` — that metadata is in `pack.json` (fan-work-policy basis).
 
-`src/` holds the reproducible build source (reference sheets, pose sheets,
-processing scripts and the final sliced `src/frames/shime1.png`–`shime46.png`),
-committed so the release ZIP can be rebuilt in CI (`src/build_pack.py`).
-Only the frames and generated `hanami-pet.json` go into the release ZIP; the
-rest of `src/` is never bundled.
+`src/` is working material (reference sheets, pose sheets, sliced frames).
+It is not published pack content and must not be bundled into a release ZIP.
+Published content will be the final `shime1.png`–`shime46.png` set plus
+`pack.json` metadata, once all frames pass the quality bar in `AGENTS.md`.
 
 ## Locked design
 
@@ -222,3 +221,33 @@ Abhay approved the fixed frames; shime32 shifted up 6px to align with
 as GitHub Release `omen-cat-v1.0.0` with `Omen-Cat.zip` (1,900,633 bytes,
 sha256 e2665ace922d9ee4bf45631a6b5287b2d9ff4e7898c804f78d5385e65e6f44e0)
 plus preview assets; catalogue entry in `pack.json` / `data/catalog.json`.
+
+## v1.0.1 fix (2026-12-22, owner feedback)
+
+- **Swing direction:** shime8/shime10 redrawn (`src/pose-fix-shime8-10.webp`,
+  processed by `src/process_frames_v101.py`) so the body hangs to the
+  **right** of the cape knot, shime10 swung further than shime8, cat still
+  facing left. shime7/shime9 (body hangs left) re-extracted from the
+  Stage 1 sheet. Tilt order fixed for Hanami's swing `[9,7,1,8,10]`:
+  far ends 9/10 get the biggest tilt, 7/8 the smaller — code rotations
+  7:−3.5°, 9:−10°, 8:+3.5°, 10:+10° (PIL counter-clockwise positive;
+  8/10 also lean right in the redrawn art). The old −10/−3.5/+3.5/+10
+  sequence treated 7→10 as one arc and made left/right swing read the same.
+- **Grip point:** cape knot at (128,16) in every held frame 5–10
+  (measured topmost-knot x 127.5–129 after processing; shime9's ear tip
+  sits slightly higher at x≈111). Previously the knot sat at x≈90–104.
+- **Size 40%:** all frame content scaled to 40% within the 256 canvas,
+  each frame shrunk toward its own anchor (floor 128,256; grip 128,16;
+  ceiling 128,8; wall 24,256; windowsill seat 128,188/182; pull-up
+  192/170,256), so `hanami-pet.json` anchors are unchanged. Note Hanami
+  normalises on-screen size by stand-frame visible height
+  (`PetSize.cs`, target 100 px), so in-canvas shrink alone does not
+  change Hanami display size; `hanami-pet.json` now also declares
+  `"scale": 0.4` and explicit `"swing": [9,7,1,8,10]` for when Hanami
+  reads a pack scale factor. Standing cat is now ~67 px tall in-canvas
+  (was ~167 px).
+- Old frames backed up in `src/frames-v1.0.0/`. ZIP rebuilt:
+  462,803 bytes, sha256
+  a23807d988f9a99958a43759beb4b9da751867f7fd803a730dafc74db169e726,
+  `validate_pack.py --full` passes. pack.json bumped to 1.0.1 with
+  `omen-cat-v1.0.1` release URLs.

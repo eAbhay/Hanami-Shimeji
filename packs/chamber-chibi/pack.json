@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "chamber-chibi",
+  "name": "Chamber Chibi",
+  "description": "Chamber from Valorant as a chibi with slicked-back light-brown hair, glasses, goatee, white dress shirt and black waistcoat with gold trim. Full 46-frame Shimeji pack: flexes his gold card at idle, aims his long golden Tour De Force sniper at the cursor while held/swung, walk, climb walls and ceilings, sit on window edges, trot with a gold teleport anchor, dash, sprawl and sleep.",
+  "author": {
+    "name": "Abhay Tomar",
+    "url": "https://github.com/eAbhay"
+  },
+  "character": {
+    "name": "Chamber",
+    "source": "Valorant",
+    "rightsHolder": "Riot Games",
+    "original": false
+  },
+  "licence": {
+    "name": "Unofficial fan work, non-commercial",
+    "basis": "fan-work-policy"
+  },
+  "attribution": "Unofficial fan-made pack by Abhay Tomar. Chamber and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+  "version": "1.0.1",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "capabilities": {
+    "climb": true,
+    "ceiling": true,
+    "sit": true,
+    "sleep": true
+  },
+  "preview": {
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/preview-contact-sheet-full.png"
+  },
+  "download": {
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/Chamber-Chibi.zip",
+    "sha256": "f889f58631e7d2ca53f77bfe6c94f9ef6c619ba884adbedc6ab90de0e2ec9199",
+    "sizeBytes": 1786776
+  },
+  "tags": [
+    "chamber",
+    "valorant",
+    "chibi",
+    "anime",
+    "game"
+  ],
+  "publishedAt": "2026-12-22T10:25:09Z",
+  "updatedAt": "2026-12-22T11:06:32Z"
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "yoru-chibi",
+  "name": "Yoru Chibi",
+  "description": "Yoru from Valorant as a chibi with spiky navy hair and blue streak, royal-blue bomber jacket with orange zip and skull patch, and orange-laced sneakers. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, trot carrying a dimensional rift orb overhead, dash with a rift trail, sprawl and sleep.",
+  "author": {
+    "name": "Abhay Tomar",
+    "url": "https://github.com/eAbhay"
+  },
+  "character": {
+    "name": "Yoru",
+    "source": "Valorant",
+    "rightsHolder": "Riot Games",
+    "original": false
+  },
+  "licence": {
+    "name": "Unofficial fan work, non-commercial",
+    "basis": "fan-work-policy"
+  },
+  "attribution": "Unofficial fan-made pack by Abhay Tomar. Yoru and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+  "version": "1.0.0",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "capabilities": {
+    "climb": true,
+    "ceiling": true,
+    "sit": true,
+    "sleep": true
+  },
+  "preview": {
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview-contact-sheet-full.png"
+  },
+  "download": {
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/Yoru-Chibi.zip",
+    "sha256": "06062c5a463c393f0476378b80c225a5c7bfb81b79640fce2fb53cc85bd8638a",
+    "sizeBytes": 1838543
+  },
+  "tags": [
+    "yoru",
+    "valorant",
+    "chibi",
+    "anime",
+    "game"
+  ],
+  "publishedAt": "2026-12-22T11:00:39Z",
+  "updatedAt": "2026-12-22T11:00:39Z"
+}
