@@ -129,9 +129,11 @@ def build_zip(out):
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for n in range(1, 47):
             info = zipfile.ZipInfo(f"img/Omen Chibi/shime{n}.png", date)
+            info.create_system = 0  # pin: ZIP bytes identical on Windows/Linux/CI
             info.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(info, (FRAMES / f"shime{n}.png").read_bytes())
         info = zipfile.ZipInfo("img/Omen Chibi/hanami-pet.json", date)
+        info.create_system = 0  # pin: ZIP bytes identical on Windows/Linux/CI
         info.compress_type = zipfile.ZIP_DEFLATED
         z.writestr(info, hanami_pet_json())
     data = out.read_bytes()
