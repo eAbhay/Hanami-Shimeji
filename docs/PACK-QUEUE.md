@@ -63,4 +63,5 @@ of 1/2/3. QA the 2|1|3 strip in play order.**
 19. [ ] ochaco-chibi — My Hero Academia
 20. [ ] all-might-chibi — My Hero Academia
 
+- Leap-off QA: shime17 faces right, away from wall (opposite shime13/14); check 13|17 strip.
 - Walk QA: 1·2·1·3 loop; shime2/3 unmistakably opposite phases, contralateral arm/leg (forward arm opposite forward leg), head/body left-profile. Near-duplicate 2/3 or same-side pacing = regenerate pair. Check combined strip.

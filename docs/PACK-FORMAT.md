@@ -80,6 +80,15 @@ of shime1/2/3. QA the combined 1|2|3 strip before final.
 attempt left near-duplicate phases — regenerate both frames as a
 matched pair with exaggerated stride.)
 
+### Leap-off frame (shime17) direction rule
+
+Leap off must face **away from the wall** it was climbing — the
+opposite direction to the wall frames (shime13/14 face left toward
+the wall, so shime17 faces **right**, leaping off into the room).
+A shime17 facing left (toward/through the wall) is a defect; a
+horizontal flip fixes it. QA shime13|17 side by side before final.
+(Found 2026-12-23 in 10 of 15 packs.)
+
 ### Swing frames (7–10) direction rule
 
 Hanami shows the dragged swing as `[9, 7, 1, 8, 10]` — far left, left,
