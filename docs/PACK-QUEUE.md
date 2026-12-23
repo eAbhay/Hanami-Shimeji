@@ -62,3 +62,5 @@ of 1/2/3. QA the 2|1|3 strip in play order.**
 18. [ ] todoroki-chibi — My Hero Academia
 19. [ ] ochaco-chibi — My Hero Academia
 20. [ ] all-might-chibi — My Hero Academia
+
+- Walk QA: 1·2·3 loop; shime2/3 unmistakably opposite phases, contralateral arm/leg (forward arm opposite forward leg), head/body left-profile. Near-duplicate 2/3 or same-side pacing = regenerate pair. Check combined strip.

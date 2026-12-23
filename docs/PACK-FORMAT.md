@@ -62,22 +62,23 @@ animation, not a separate portrait. shime1 must therefore be a
 same scale, stance width and feet baseline as shime2/3, so the
 alternation is seamless. A front-facing or three-quarter stand is a
 defect: the pet visibly flickers/turns toward the viewer on every
-step. (Found 2026-12-23 in neon/yoru/chamber; gekko is the reference
-for a correct stand.) Note Hanami also sizes the pet by shime1's
+step. (Found 2026-12-23 in neon/yoru/chamber.) Note Hanami also sizes the pet by shime1's
 visible height, so keep that height consistent with the walk frames.
 
 ### Walk cycle (shime2/3) phase rule
 
-Hanami plays walking as **2·1·3·1** (walk → stand → walk → stand), so
-shime2 and shime3 must be **opposite phases**: one has right arm +
-left leg forward, the other left arm + right leg forward (quadrupeds:
-opposite leg pairs). Head **and** body stay side-profile facing left
-in all of shime1/2/3 — a head/body turned toward the viewer in a walk
-frame, or both walk frames sharing the same arm/leg phase, is a
-defect: the pet turns toward the viewer or steps with the same side
-twice. QA the shime2|1|3 strip (in play order) before final.
-(Found 2026-12-23 in killjoy/anya/neon head direction and
-chamber/luffy/reyna/sage/gojo duplicate phase.)
+Hanami plays walking as **1·2·3** looping, so shime2 and shime3
+must be **unmistakably opposite phases** at thumbnail size — a
+near-duplicate pair is a defect even if pixels differ. Biomechanics
+are contralateral: within each frame the forward arm is on the
+**opposite side** to the forward leg (left leg forward + right arm
+forward, then right leg forward + left arm forward; quadrupeds:
+opposite diagonal leg pairs). Same-side arm+leg forward ("pacing")
+is a defect. Head **and** body stay side-profile facing left in all
+of shime1/2/3. QA the combined 1|2|3 strip before final.
+(Found 2026-12-23 across most packs incl. gekko/jett; first fix
+attempt left near-duplicate phases — regenerate both frames as a
+matched pair with exaggerated stride.)
 
 ### Swing frames (7–10) direction rule
 
