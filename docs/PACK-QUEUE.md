@@ -27,6 +27,10 @@ then commits and pushes himself.
 Default style: chibi (like omen-chibi), 256x256, facing left,
 side-profile windowsill sit, both-hands ceiling hang, fan-work
 attribution per pack. Cat variants only where marked.
+**Stand rule (2026-12-23): shime1 must be a side-profile stand facing
+left, same scale/baseline as walk frames shime2/3 — Hanami alternates
+stand/walk while walking, so a front-facing stand flickers. See
+docs/PACK-FORMAT.md. QA every pack's shime1|2|3 strip before final.**
 
 ## Done / awaiting final approval
 

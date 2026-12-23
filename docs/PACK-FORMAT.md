@@ -32,7 +32,7 @@ Hanami also accepts Shimeji images in the ZIP root, `img/`, one folder deeper, o
 
 Hanami's minimum import requirement is the frames needed to stand, walk, fall and be dragged. In the default Shimeji-ee numbering that is `shime1`–`shime10`.
 
-A full-quality Hanami Shimeji pack should provide all 46 frames; since Hanami commit `c50f6d8` every one of them is used. The groups are:
+A full-quality Hanami Shimeji pack should provide all 46 classic frames. The important groups are:
 
 | Frames | Meaning |
 | --- | --- |
@@ -43,24 +43,28 @@ A full-quality Hanami Shimeji pack should provide all 46 frames; since Hanami co
 | 7–10 | swing while dragged |
 | 11 | sit |
 | 12–14 | grab/climb wall |
-| 15–17 | on a wall: look around (15), slide down (16), leap off (17) |
 | 18–19 | bounce/land |
 | 20–21 | creep/sprawl/sleep |
 | 22 | jump |
 | 23–25 | grab/climb ceiling |
 | 26 | sit and look up |
-| 27–28 | sit with arms crossed (27), sit swinging a leg (28) |
-| 29 | wave |
 | 30–33 | sit on edge / dangle legs |
-| 34–35 | carry (trots along with a parcel) |
-| 36–37 | pull-up over a window's top edge (drawn facing right) |
-| 38–39 | flop (on the face, then on the back) |
-| 40–42, 46 | fidgets 1–4 (stretches and other standing extras) |
-| 42–43 | dash (crouch, then shoot off) |
-| 44 | fidget 5 (head tilted, or showing something off) |
-| 45 | sleep |
+| 34–46 | carry, pull-up, split and other classic extras |
 
 Abilities in Hanami follow the frames: wall climbing needs 12–14, ceiling needs 23–25, sitting needs 11, sleeping/sprawling needs 21.
+
+### Stand frame (shime1) direction rule
+
+Hanami's walk cycle **alternates the stand frame with the walk frames**
+(stand → walk → stand → walk), so shime1 is part of the walking
+animation, not a separate portrait. shime1 must therefore be a
+**side-profile stand facing the walking direction (left)**, with the
+same scale, stance width and feet baseline as shime2/3, so the
+alternation is seamless. A front-facing or three-quarter stand is a
+defect: the pet visibly flickers/turns toward the viewer on every
+step. (Found 2026-12-23 in neon/yoru/chamber; gekko is the reference
+for a correct stand.) Note Hanami also sizes the pet by shime1's
+visible height, so keep that height consistent with the walk frames.
 
 ### Swing frames (7–10) direction rule
 
@@ -106,10 +110,6 @@ display smaller than a humanoid (e.g. a cat at 40%) declares
 fields, so this takes effect once Hanami reads a pack scale factor;
 until then the declared value documents intent and other Shimeji apps
 see the smaller in-canvas art.
-
-## Action player on the website
-
-Each pack page lets visitors play the pet's actions (walk, dash, carry, sit, creep, flop, climb a wall, slide, pull up, hang from the ceiling, fall, struggle, sleep, wave, fidgets and so on) and step through all 46 frames. The animations are built in the browser from the pack's individual PNGs, using the same frame/tick table as Hanami (`assets/actions.js`; one tick is 1/25 s), which follows Hanami's `ShimejiFrames.cs`, the pack map in `hanami-pet.json` and `HanamiFrames.cs`. The Pages workflow publishes `packs/<slug>/src/frames/` for this. A pack with missing frames gets the actions that need them greyed out. If a pack ever uses a different frame mapping through `hanami-pet.json`, `assets/actions.js` needs a per-pack override.
 
 ## Catalogue metadata
 
