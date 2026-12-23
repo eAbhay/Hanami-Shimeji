@@ -1,6 +1,6 @@
 name: Deploy site
 
-# Publishes the static catalogue site (index.html, assets/, data/) to GitHub Pages.
+# Publishes the static catalogue site (index.html, pack.html, assets/, data/) to GitHub Pages.
 # One-time setup by the owner: make the repo public, then Settings > Pages > Source: "GitHub Actions".
 # No build step and no secrets: the site reads data/catalog.json, which points at GitHub Release assets.
 
@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - index.html
+      - pack.html
       - assets/**
       - data/catalog.json
       - .github/workflows/pages.yml
@@ -38,7 +39,7 @@ jobs:
       - name: Assemble site (site files only; no pack sources or ZIPs)
         run: |
           mkdir _site
-          cp index.html _site/
+          cp index.html pack.html _site/
           cp -r assets data _site/
 
       - uses: actions/configure-pages@v5

@@ -11,7 +11,7 @@ Hanami already has the right seams for this site:
 Add a third browse source, **Hanami Shimeji**, once the site URL is stable:
 
 - Start URL: the catalogue home page.
-- Item page: `/pets/<slug>/` (or `/#pack=<slug>` while the site is a single-page catalogue).
+- Item page: `/pets/<slug>/` (today: `pack.html?slug=<slug>`; old `/#pack=<slug>` links redirect there).
 - `ItemFromUrl` returns `<slug>` on a pack page and `null` elsewhere.
 - `GetAsync` fetches the catalogue index, finds the pack, downloads its ZIP over HTTPS with a size cap, verifies the SHA-256 from the catalogue, then imports it through the existing ZIP importer.
 - On import, set `source: { site: "hanami-shimeji", slug, submittedBy: <author> }`.
