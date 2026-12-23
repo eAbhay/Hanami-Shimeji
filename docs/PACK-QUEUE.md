@@ -31,6 +31,9 @@ attribution per pack. Cat variants only where marked.
 left, same scale/baseline as walk frames shime2/3 — Hanami alternates
 stand/walk while walking, so a front-facing stand flickers. See
 docs/PACK-FORMAT.md. QA every pack's shime1|2|3 strip before final.**
+**Walk rule (2026-12-23): cycle plays 2·1·3·1, so shime2/shime3 are
+opposite arm+leg phases; head+body side-profile facing left in all
+of 1/2/3. QA the 2|1|3 strip in play order.**
 
 ## Done / awaiting final approval
 

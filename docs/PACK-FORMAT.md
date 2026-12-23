@@ -66,6 +66,19 @@ step. (Found 2026-12-23 in neon/yoru/chamber; gekko is the reference
 for a correct stand.) Note Hanami also sizes the pet by shime1's
 visible height, so keep that height consistent with the walk frames.
 
+### Walk cycle (shime2/3) phase rule
+
+Hanami plays walking as **2·1·3·1** (walk → stand → walk → stand), so
+shime2 and shime3 must be **opposite phases**: one has right arm +
+left leg forward, the other left arm + right leg forward (quadrupeds:
+opposite leg pairs). Head **and** body stay side-profile facing left
+in all of shime1/2/3 — a head/body turned toward the viewer in a walk
+frame, or both walk frames sharing the same arm/leg phase, is a
+defect: the pet turns toward the viewer or steps with the same side
+twice. QA the shime2|1|3 strip (in play order) before final.
+(Found 2026-12-23 in killjoy/anya/neon head direction and
+chamber/luffy/reyna/sage/gojo duplicate phase.)
+
 ### Swing frames (7–10) direction rule
 
 Hanami shows the dragged swing as `[9, 7, 1, 8, 10]` — far left, left,
