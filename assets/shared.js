@@ -24,6 +24,9 @@ window.HS = (() => {
   // Every pack has its own page: pack.html?slug=<slug>. One template, no build step.
   const packUrl = (slug) => `pack.html?slug=${encodeURIComponent(slug)}`;
 
+  // Individual frames are published with the site, next to each pack's sources.
+  const frameUrl = (slug, n) => `packs/${encodeURIComponent(slug)}/src/frames/shime${n}.png`;
+
   async function fetchCatalog() {
     const response = await fetch('data/catalog.json', { headers: { Accept: 'application/json' } });
     if (!response.ok) throw new Error(`Catalogue request failed: ${response.status}`);
@@ -31,5 +34,5 @@ window.HS = (() => {
     return Array.isArray(catalog.packs) ? catalog.packs : [];
   }
 
-  return { escapeHtml, formatBytes, capabilityChips, packUrl, fetchCatalog };
+  return { escapeHtml, formatBytes, capabilityChips, packUrl, frameUrl, fetchCatalog };
 })();
