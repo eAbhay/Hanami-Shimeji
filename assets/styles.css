@@ -30,13 +30,23 @@
   }
 }
 
+/* Registered so the background glow can fade smoothly when the season changes. */
+@property --glow-a { syntax: '<color>'; inherits: true; initial-value: #c94f7c; }
+@property --glow-b { syntax: '<color>'; inherits: true; initial-value: #6d5bd0; }
+:root { --glow-a: #c94f7c; --glow-b: #6d5bd0; }
+html { transition: --glow-a 1s ease, --glow-b 1s ease; }
+html[data-season="spring"] { --glow-a: #ff9bbd; --glow-b: #b7e4c7; }
+html[data-season="summer"] { --glow-a: #ffb347; --glow-b: #ff7a59; }
+html[data-season="autumn"] { --glow-a: #e0762c; --glow-b: #b5462f; }
+html[data-season="winter"] { --glow-a: #7fb5ff; --glow-b: #b7a6ff; }
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
   background:
-    radial-gradient(circle at 12% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 34rem),
-    radial-gradient(circle at 92% 12%, color-mix(in srgb, var(--violet) 16%, transparent), transparent 30rem),
+    radial-gradient(circle at 12% 0%, color-mix(in srgb, var(--glow-a) 18%, transparent), transparent 34rem),
+    radial-gradient(circle at 92% 12%, color-mix(in srgb, var(--glow-b) 18%, transparent), transparent 30rem),
     var(--bg);
   color: var(--text);
 }
@@ -46,7 +56,7 @@ a { color: inherit; }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; text-decoration: none; letter-spacing: -.02em; }
 .brand-mark { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); }
-.nav-links { display: flex; gap: 22px; color: var(--muted); font-weight: 650; }
+.nav-links { margin-left: auto; display: flex; gap: 22px; color: var(--muted); font-weight: 650; }
 .nav-links a { text-decoration: none; }
 .nav-links a:hover { color: var(--accent-strong); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr); gap: 56px; align-items: center; padding-top: 64px; }
@@ -63,6 +73,7 @@ h3 { font-size: 20px; letter-spacing: -.025em; }
   display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px;
   border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text);
   font-weight: 800; text-decoration: none; box-shadow: 0 10px 28px rgba(122, 45, 76, .08);
+  transition: transform .2s ease, box-shadow .2s ease;
 }
 .button.primary { border-color: transparent; background: var(--accent); color: white; }
 @media (prefers-color-scheme: dark) { .button.primary { color: #2b1220; } }
@@ -107,19 +118,30 @@ h3 { font-size: 20px; letter-spacing: -.025em; }
 }
 .result-count { min-height: 1.5em; margin: 20px 2px; color: var(--muted); font-weight: 650; }
 .pack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
-.pack-card { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: 0 12px 32px rgba(122,45,76,.08); }
-.pack-preview { display: grid; place-items: center; aspect-ratio: 4 / 3; background: radial-gradient(circle at 50% 35%, var(--accent-soft), var(--surface-2)); }
-.pack-preview img { width: 100%; height: 100%; object-fit: contain; image-rendering: auto; }
-.pack-body { padding: 16px; }
+.pack-card { position: relative; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: 0 12px 32px rgba(122,45,76,.08); transition: transform .28s cubic-bezier(.2,.8,.2,1), box-shadow .28s ease, border-color .28s ease; }
+/* Previews are 256x256, so the box is square and the image is fitted (never cropped). */
+.pack-preview { position: relative; flex: none; overflow: hidden; aspect-ratio: 1 / 1; background: radial-gradient(circle at 50% 35%, var(--accent-soft), var(--surface-2)); }
+.pack-preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; image-rendering: auto; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+.pack-body { display: flex; flex: 1; flex-direction: column; padding: 16px; }
 .pack-meta { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12px; font-weight: 700; }
 .pack-body h3 { margin-top: 8px; font-size: 17px; }
 /* The title link covers the whole card, so clicking anywhere opens the pack page. */
 .pack-link { color: inherit; text-decoration: none; }
 .pack-link::after { content: ""; position: absolute; inset: 0; z-index: 0; }
-.pack-card:hover { border-color: var(--accent); }
+@media (hover: hover) {
+  .pack-card:hover { transform: translateY(-8px); border-color: var(--accent); box-shadow: 0 30px 54px rgba(122,45,76,.24), 0 6px 14px rgba(122,45,76,.12); }
+  .pack-card:hover .pack-preview img { transform: scale(1.06); }
+  .mini-card:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(122,45,76,.16); }
+  .button:hover { transform: translateY(-2px); }
+}
+.pack-card:active { transform: translateY(-3px); }
+@media (hover: hover) and (prefers-color-scheme: dark) {
+  .pack-card:hover { box-shadow: 0 30px 56px rgba(0,0,0,.6), 0 0 34px color-mix(in srgb, var(--accent) 28%, transparent); }
+  .mini-card:hover { box-shadow: 0 14px 28px rgba(0,0,0,.5); }
+}
 .pack-link:focus-visible { outline: none; }
 .pack-card:has(.pack-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
-.pack-actions { position: relative; z-index: 1; }
+.pack-actions { position: relative; z-index: 1; margin-top: auto; }
 .pack-body p { margin: 8px 0; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
 /* Long descriptions are cut to 3 lines on the card; the full text is in Details. */
 .pack-body h3 + p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
@@ -161,7 +183,7 @@ main#pack { padding: 28px 0 56px; }
 .more { margin-top: 44px; }
 .more h2 { margin-bottom: 16px; font-size: 24px; letter-spacing: -.03em; }
 .mini-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
-.mini-card { display: grid; gap: 8px; padding: 10px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); text-decoration: none; font-weight: 800; font-size: 14px; }
+.mini-card { transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; display: grid; gap: 8px; padding: 10px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); text-decoration: none; font-weight: 800; font-size: 14px; }
 .mini-card:hover { border-color: var(--accent); }
 .mini-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 10px; background: radial-gradient(circle at 50% 35%, var(--accent-soft), var(--surface-2)); }
 
@@ -188,3 +210,11 @@ main#pack { padding: 28px 0 56px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
+
+/* Seasonal live background (assets/season.js draws into #sky) */
+#sky { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+.seasons { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--surface) 80%, transparent); backdrop-filter: blur(8px); }
+.seasons button { width: 32px; height: 32px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 16px; line-height: 1; cursor: pointer; transition: background .2s ease, transform .2s ease; }
+.seasons button:hover { transform: scale(1.12); }
+.seasons button[aria-pressed="true"] { background: var(--accent-soft); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent); }
+.seasons button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }

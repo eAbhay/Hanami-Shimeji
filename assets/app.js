@@ -60,7 +60,6 @@ function render() {
           ${(pack.tags ?? []).slice(0, 3).map((tag) => `<span class="chip neutral">${escapeHtml(tag)}</span>`).join('')}
         </div>
         <div class="pack-actions">
-          <a class="button" href="${escapeHtml(packUrl(pack.slug))}">Details</a>
           <a class="button primary" href="${escapeHtml(pack.download?.url)}" download>Download</a>
         </div>
       </div>
