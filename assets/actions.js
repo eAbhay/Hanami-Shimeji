@@ -52,7 +52,7 @@
     {
       id: 'held', label: 'Picked up',
       actions: [
-        { id: 'struggle', label: 'Struggle', steps: seq([5, 5], [6, 5], [5, 5], [6, 5], [5, 50], [5, 5], [6, 5], [5, 5], [6, 5], [5, 5], [6, 5], [5, 100]), note: 'held still; Hanami shows frame 5 where the standing frame 1 would be' },
+        { id: 'struggle', label: 'Struggle', steps: seq([5, 5], [6, 5], [5, 5], [6, 5], [5, 50], [5, 5], [6, 5], [5, 5], [6, 5], [5, 5], [6, 5], [5, 100]), describeSeconds: 0.8, note: 'held still; Hanami shows frame 5 where the standing frame 1 would be' },
         { id: 'swing', label: 'Swing', steps: seq([9, 7], [7, 7], [5, 7], [8, 7], [10, 7], [8, 7], [5, 7], [7, 7]), note: 'while dragged, Hanami picks the frame by how far the body trails the cursor (9, 7, 5, 8, 10)' },
       ],
     },

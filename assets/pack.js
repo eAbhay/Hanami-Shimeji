@@ -83,7 +83,7 @@ function setupPlayer(pack) {
     const order = action.steps.map((s) => s.frame).filter((f, i, a) => i === 0 || f !== a[i - 1]);
     return (order.length <= 8 ? order : action.frames).join(' · ');
   };
-  const seconds = (action) => (action.totalTicks * TICK_MS / 1000);
+  const seconds = (action) => action.describeSeconds ?? (action.totalTicks * TICK_MS / 1000);
 
   function describe(action) {
     const played = action.playTicks * TICK_MS / 1000;

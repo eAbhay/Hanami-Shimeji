@@ -67,7 +67,7 @@ visible height, so keep that height consistent with the walk frames.
 
 ### Walk cycle (shime2/3) phase rule
 
-Hanami plays walking as **1·2·3** looping, so shime2 and shime3
+Hanami plays walking as **1·2·1·3** looping, so shime2 and shime3
 must be **unmistakably opposite phases** at thumbnail size — a
 near-duplicate pair is a defect even if pixels differ. Biomechanics
 are contralateral: within each frame the forward arm is on the
