@@ -78,13 +78,20 @@ function setupPlayer(pack) {
     return action.steps[0];
   };
 
-  const frameLabel = (action) => action.frames.join(' · ');
+  // The frames in the order they play (a walk is 1 · 2 · 1 · 3), long cycles shortened to the frames they use.
+  const frameLabel = (action) => {
+    const order = action.steps.map((s) => s.frame).filter((f, i, a) => i === 0 || f !== a[i - 1]);
+    return (order.length <= 8 ? order : action.frames).join(' · ');
+  };
   const seconds = (action) => (action.totalTicks * TICK_MS / 1000);
 
   function describe(action) {
-    const loop = action.animated
-      ? `loops every ${seconds(action).toFixed(1)} s`
-      : action.totalTicks >= 100 ? 'one pose, held until the pet does something else' : `one pose, Hanami holds it for ${seconds(action).toFixed(1)} s`;
+    const played = action.playTicks * TICK_MS / 1000;
+    const loop = action.extra
+      ? `${action.animated ? `${seconds(action).toFixed(1)} s round, ` : 'one pose, '}Hanami plays it for ${played.toFixed(1)} s`
+      : action.animated
+        ? `loops every ${seconds(action).toFixed(1)} s`
+        : action.totalTicks >= 100 ? 'one pose, held until the pet does something else' : `one pose, Hanami holds it for ${seconds(action).toFixed(1)} s`;
     const note = action.note ? ` · ${escapeHtml(action.note)}` : '';
     caption.innerHTML = `<strong>${escapeHtml(action.label)}</strong> · frame${action.frames.length > 1 ? 's' : ''} ${frameLabel(action)} · ${loop}${note}`;
   }
