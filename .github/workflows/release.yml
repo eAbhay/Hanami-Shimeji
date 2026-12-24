@@ -61,6 +61,11 @@ jobs:
       - name: Build ZIP and previews from source
         run: python3 "packs/${PACK}/src/build_pack.py"
 
+      - name: Canonicalise ZIP (checksum must not depend on the build OS)
+        run: |
+          ZIP=$(python3 tools/release_prep.py assets "$PACK" | head -1 | cut -f1)
+          python3 tools/canon_zip.py "$ZIP"
+
       - name: Validate pack (all 46 frames)
         run: |
           ZIP=$(python3 tools/release_prep.py assets "$PACK" | head -1 | cut -f1)

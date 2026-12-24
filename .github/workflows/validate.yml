@@ -1,7 +1,10 @@
 name: Validate
 
+# Branch pushes only: `gh release create` pushes a tag per pack, and tag pushes
+# must not start a run (bulk publish = one push to main = one run).
 on:
   push:
+    branches: [main]
   pull_request:
 
 permissions:
@@ -18,19 +21,4 @@ jobs:
       - name: Validate catalogue
         run: python3 tools/validate_catalog.py
       - name: Compile tools
-        run: python3 -m py_compile tools/validate_pack.py tools/validate_catalog.py tools/build_catalog.py tools/release_prep.py
-
-  build-omen-cat:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python3 -m pip install Pillow
-      - name: Build omen-cat ZIP from source
-        run: python3 packs/omen-cat/src/build_pack.py
-      - name: Validate built pack (all 46 frames)
-        run: python3 tools/validate_pack.py --full packs/omen-cat/dist/Omen-Cat.zip
-      - name: ZIP matches catalogue checksum
-        run: python3 tools/release_prep.py verify omen-cat packs/omen-cat/dist/Omen-Cat.zip
+        run: python3 -m py_compile tools/validate_pack.py tools/validate_catalog.py tools/build_catalog.py tools/release_prep.py tools/canon_zip.py tools/publish_bundles.py

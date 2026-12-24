@@ -32,6 +32,9 @@ import sys
 import zipfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from canon_zip import canonicalize  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -114,6 +117,10 @@ def main() -> int:
         if not dist_zip.exists():
             failures.append(f"{slug}: {dist_zip} missing and no build produced it")
             continue
+        # Bundled build_pack.py files differ in how they write ZIP headers (the
+        # creating OS differs Windows vs Linux), so normalise: the recorded
+        # sha256 must not depend on the machine that built the ZIP.
+        canonicalize(dist_zip)
 
         validator = root / "tools" / "validate_pack.py"
         if validator.exists():
