@@ -15,6 +15,21 @@ paths (`packs/<slug>/...`). To publish:
    SHA-256 is the same whether it was built on Windows, macOS or Linux.
 3. Commit and push once: `git add -A && git commit -m "Add pack bundles" && git push`
 
+## Commit first, release after
+
+Releases can be made after the commit; the second run leaves the tree clean:
+
+```
+python3 tools/publish_bundles.py --zip <bundles.zip> --write   # merge, build, fix sha, rebuild catalogue
+git add -A && git commit -m "Add pack bundles" && git push      # one push
+python3 tools/publish_bundles.py --release                      # one silent pre-release per pack
+git status                                                      # clean
+```
+
+`--write --release` also works in the second step: `build_catalog.py`
+only changes `data/catalog.json` (including `generatedAt`) when the pack
+metadata changed, so rerunning it after the commit does not dirty the tree.
+
 ## What runs on GitHub
 
 - `--release` creates **one silent pre-release per pack** (tag
