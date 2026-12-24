@@ -11,7 +11,23 @@ paths (`packs/<slug>/...`). To publish:
    stale, rebuilds `data/catalog.json`, and creates any missing
    GitHub beta (pre-)release with ZIP + preview assets. Existing
    releases are skipped; stable releases are never touched.
-3. Commit and push: `git add -A && git commit -m "Add pack bundles" && git push`
+   Each built ZIP is normalised by `tools/canon_zip.py` first, so its
+   SHA-256 is the same whether it was built on Windows, macOS or Linux.
+3. Commit and push once: `git add -A && git commit -m "Add pack bundles" && git push`
+
+## What runs on GitHub
+
+- `--release` creates **one silent pre-release per pack** (tag
+  `<slug>-v<version>`); the catalogue download URLs point at these. It
+  runs `gh release create`, which pushes a tag. Tag pushes do **not**
+  start any workflow (Validate and Deploy site only run for pushes to
+  `main` and for pull requests).
+- A bulk publish is therefore **one push to `main` = one Validate run
+  and one Deploy site run**, however many packs it contains.
+- Validate checks the catalogue (`tools/validate_catalog.py`) and that
+  the tools compile. It does not rebuild pack ZIPs; the ZIP checksum in
+  `pack.json` is written by `publish_bundles.py` and the manual
+  `release.yml` workflow re-checks it before it touches a release.
 
 Dry run first if you like: `python3 tools/publish_bundles.py`
 One pack only: add `--only <slug>`. Needs python3 + Pillow, gh logged in.

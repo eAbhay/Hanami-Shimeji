@@ -22,7 +22,9 @@ from the repo root; the script merges only packs/ entries from the zip
 (any docs/tools/readme entries are ignored), then publishes
 (reads every packs/*/pack.json, rebuilds+validates ZIPs, rebuilds
 catalogue, creates missing beta releases, skips existing/stable),
-then commits and pushes himself.
+then commits and pushes himself. `--release` makes one silent
+pre-release per pack; GitHub Actions run once per push to `main`
+(Validate + Deploy), never per release/tag. See README-BUNDLES.md.
 
 Default style: chibi (like omen-chibi), 256x256, facing left,
 side-profile windowsill sit, both-hands ceiling hang, fan-work
