@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "slug": "luffy-chibi",
+  "name": "Luffy Chibi",
+  "description": "Monkey D. Luffy from One Piece as a chibi with messy black hair under his straw hat with red band, scar under his left eye, red open shirt, blue shorts with white fur trim, yellow sash and sandals. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, jump with a stretched rubber arm, trot carrying a big meat-on-a-bone overhead, dash with a rubber arm trailing behind, sprawl asleep with a snot bubble, and sleep curled up hugging the meat bone with his hat over his face.",
+  "author": {
+    "name": "Abhay Tomar",
+    "url": "https://github.com/eAbhay"
+  },
+  "character": {
+    "name": "Monkey D. Luffy",
+    "source": "One Piece",
+    "rightsHolder": "Eiichiro Oda / Shueisha",
+    "original": false
+  },
+  "licence": {
+    "name": "Unofficial fan work, non-commercial",
+    "basis": "fan-work-policy"
+  },
+  "attribution": "Unofficial fan-made pack by Abhay Tomar. Monkey D. Luffy and One Piece belong to Eiichiro Oda / Shueisha. Not affiliated with or endorsed by Eiichiro Oda or Shueisha.",
+  "version": "1.0.4",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "capabilities": {
+    "climb": true,
+    "ceiling": true,
+    "sit": true,
+    "sleep": true
+  },
+  "preview": {
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/preview-contact-sheet-full.png"
+  },
+  "download": {
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/Luffy-Chibi.zip",
+    "sha256": "5a271e10a04d62724b903cba8a4e466db3d536e6560bc3900d596ce327f2a564",
+    "sizeBytes": 2344242
+  },
+  "tags": [
+    "luffy",
+    "monkey-d-luffy",
+    "one-piece",
+    "straw-hat",
+    "chibi",
+    "anime"
+  ],
+  "publishedAt": "2026-12-22T16:46:57Z",
+  "updatedAt": "2026-12-23"
+}

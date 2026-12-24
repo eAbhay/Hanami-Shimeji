@@ -81,7 +81,7 @@ one script (`src/process_frames.py`, mirrors the sage-chibi pipeline);
 sheet 1–10 is a 5×2 grid, the rest 3×3, assigned by centroid cell so
 detached swirls/arcs/turret stay with their pose.
 
-Quirks: walk 2/3 near-identical stride; held/swing 5–10 beanie cone
+Quirks: held/swing 5–10 beanie cone
 is very tall (gnome-like, body smaller in swing frames 7/9 which are
 height-capped); push-off 17 faces right (leaping away from the wall);
 sits 26–28 ~151–175px tall (smaller than sit 11/29, sheet scale);
@@ -96,3 +96,13 @@ Validation: `validate_pack.py --full` OK (46 frames, 256×256,
 climb/ceiling/sit/sleep, custom mapping warning). ZIP 2,012,821
 bytes, sha256
 `314702c6ba72f308ddd00c242fdd6ea14ce2bcd062bc72d0ddc6ed522b5a35fc`.
+
+Walk fix 2026-12-23 (v1.0.2): shime2/3 redrawn strict left-profile
+opposite phases (2: near arm back/far arm forward, near leg forward;
+3: near arm forward/far arm back, near leg trailing, far leg forward
+darkened x0.70 in processing) via `src/process_walkfix.py` from
+`src/pose-fix-shime2-3-walk.webp`; old frames
+`shime{2,3}-pre-walkfix.png`. Height 202px = shime1, centre-x ~128,
+baseline y=256, fringe 0. ZIP 1,995,760 bytes, sha256
+`8d29e0bbc0ab0541599c4d4ea3b7496bfef4660134de2a30cf7c8a79fb792cf7`,
+validate --full OK.

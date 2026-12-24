@@ -153,3 +153,36 @@ climb/ceiling/sit/sleep, custom mapping warning). v1.0.0 ZIP was
 1,666,566 bytes. v1.0.1 (pet revision) ZIP 1,846,854 bytes, sha256
 `bf943bbe84a01f475f43a38508c0472be68d844844a9479149fd6687bee6feb1`,
 re-validated `--full` OK after the revision.
+
+## v1.0.2 walk-phase fix (2026-12-23)
+
+Owner audit: old shime2/3 were near-identical same phase (near arm back,
+far arm forward, same stride) — not contralateral. Regenerated matched
+pair (`src/pose-fix-walk-shime{2,3}.webp` magenta screen, Gekko alone,
+processed by `src/process_frames_walkfix2.py`; old frames backed up as
+`src/frames/shime{2,3}-pre-walkfix2.png`). shime2 near leg + far arm
+forward, far leg + near (tattooed) arm back; shime3 opposite; far limbs
+darker shaded. Wingman hop composited at the revision walk placements;
+Gekko-only bodies also in `src/frames-base/` so `process_revision.py`
+re-runs keep the fix. Height 209px = shime1, baseline y=256. Head reads
+slightly less chibi than shime1. ZIP 1,849,128 bytes, sha256
+a7110c95e0367abc4f58c1ff1c834c370c50208191d9a1e960e40aa02253b47e,
+`validate_pack.py --full` passes.
+
+## v1.0.3 sit-on-edge frame 32 fix (2026-12-23)
+
+Owner change request: "Sit on edge, frame 32 is weirdly made, update it"
+(old 32: legs kicked back with one arm raised behind his head, reading as
+falling off the sill). Regenerated as a natural swing-back phase by
+editing shime33 (`src/pose-fix-shime32-sit.webp` magenta screen, Gekko
+alone; processed by `src/process_frames_sitfix32.py`; old frame backed up
+as `src/frames/shime32-pre-sitfix.png`): seated side-profile facing left,
+both arms down gripping the sill beside his hips like 30/33, legs swung
+back under the seat, knees bent, feet tucked down-back. 210px tall, top
+y=34 (head line matches 30/33), bbox centred x=128 on the 128,168
+sitDangle anchor; Wingman sit composited at the revision placement
+(52,186); Gekko-only body in `src/frames-base/` so revision re-runs keep
+it. Slightly softer detail than neighbours (edited from the 256px frame).
+ZIP 1,847,710 bytes, sha256
+a7929d64e0ac89b12e6c260d4502bc368dd60b510f57c3e42a3b608b41ede504,
+`validate_pack.py --full` passes. Awaiting owner re-approval.

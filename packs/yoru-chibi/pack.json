@@ -18,7 +18,7 @@
     "basis": "fan-work-policy"
   },
   "attribution": "Unofficial fan-made pack by Abhay Tomar. Yoru and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "frameSize": {
     "width": 256,
     "height": 256
@@ -78,14 +78,14 @@
     "sleep": true
   },
   "preview": {
-    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview.png",
-    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview.gif",
-    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview-contact-sheet-full.png"
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/preview-contact-sheet-full.png"
   },
   "download": {
-    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/Yoru-Chibi.zip",
-    "sha256": "06062c5a463c393f0476378b80c225a5c7bfb81b79640fce2fb53cc85bd8638a",
-    "sizeBytes": 1838543
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/Yoru-Chibi.zip",
+    "sha256": "5e5234f0b8b1fa7ae5a6dd494189d7e72ebfec30425e6520bb7063df729aaa45",
+    "sizeBytes": 1823537
   },
   "tags": [
     "yoru",
@@ -95,5 +95,5 @@
     "game"
   ],
   "publishedAt": "2026-12-22T11:00:39Z",
-  "updatedAt": "2026-12-22T11:00:39Z"
+  "updatedAt": "2026-12-23T14:45:00Z"
 }

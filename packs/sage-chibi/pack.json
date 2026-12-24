@@ -18,7 +18,7 @@
     "basis": "fan-work-policy"
   },
   "attribution": "Unofficial fan-made pack by Abhay Tomar. Sage and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "frameSize": {
     "width": 256,
     "height": 256
@@ -78,14 +78,14 @@
     "sleep": true
   },
   "preview": {
-    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview.png",
-    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview.gif",
-    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview-contact-sheet-full.png"
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/preview-contact-sheet-full.png"
   },
   "download": {
-    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/Sage-Chibi.zip",
-    "sha256": "aa1f2ccbd774d35a337c2cf95663c9c944bda458841f57ad937c97dd5680c38b",
-    "sizeBytes": 2068952
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/Sage-Chibi.zip",
+    "sha256": "835f101e653838969ba61eb0a8c825b3e95858843fba66f64342c2540cae06f3",
+    "sizeBytes": 2055520
   },
   "tags": [
     "sage",
@@ -95,5 +95,5 @@
     "game"
   ],
   "publishedAt": "2026-12-21T19:40:56Z",
-  "updatedAt": "2026-12-21T19:40:56Z"
+  "updatedAt": "2026-12-23"
 }

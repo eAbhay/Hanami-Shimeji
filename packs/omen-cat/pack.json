@@ -18,7 +18,7 @@
     "basis": "fan-work-policy"
   },
   "attribution": "Unofficial fan-made pack by Abhay Tomar. Omen and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "frameSize": {
     "width": 256,
     "height": 256
@@ -78,14 +78,14 @@
     "sleep": true
   },
   "preview": {
-    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/preview.png",
-    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/preview.gif",
-    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/preview-contact-sheet-full.png"
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/preview-contact-sheet-full.png"
   },
   "download": {
-    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/Omen-Cat.zip",
-    "sha256": "383c34228bb3a8516c5ba554b3053cc1cb9e3c68d1b10bd94745a96f7f6bd059",
-    "sizeBytes": 1874276
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/Omen-Cat.zip",
+    "sha256": "8c72b14a884e755e4d511d0d18c8990260ed885001b68160bef1092df5399d11",
+    "sizeBytes": 1879661
   },
   "tags": [
     "omen",
@@ -95,5 +95,5 @@
     "game"
   ],
   "publishedAt": "2026-12-21T14:50:08Z",
-  "updatedAt": "2026-12-21T20:20:36Z"
+  "updatedAt": "2026-12-23T14:45:20Z"
 }

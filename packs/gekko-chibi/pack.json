@@ -18,7 +18,7 @@
     "basis": "fan-work-policy"
   },
   "attribution": "Unofficial fan-made pack by Abhay Tomar. Gekko, Wingman, Dizzy, Mosh and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "frameSize": {
     "width": 256,
     "height": 256
@@ -78,14 +78,14 @@
     "sleep": true
   },
   "preview": {
-    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview.png",
-    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview.gif",
-    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview-contact-sheet-full.png"
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/preview-contact-sheet-full.png"
   },
   "download": {
-    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/Gekko-Chibi.zip",
-    "sha256": "4ec48dcf63bfd0d35d81f2390a71c7e00960e21798d1c99535c82526329de006",
-    "sizeBytes": 1846854
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/Gekko-Chibi.zip",
+    "sha256": "174f3b20a1e11a1934b777e3bdb533bedbe6ff4423e97964bc8924fd497ba789",
+    "sizeBytes": 1847710
   },
   "tags": [
     "gekko",
@@ -98,5 +98,5 @@
     "game"
   ],
   "publishedAt": "2026-12-22T10:36:46Z",
-  "updatedAt": "2026-12-22T11:01:07Z"
+  "updatedAt": "2026-12-23T22:21:28Z"
 }

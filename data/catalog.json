@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T15:18:18Z",
+  "generatedAt": "2026-12-24T13:14:15Z",
   "packs": [
     {
       "schemaVersion": 1,
-      "slug": "yoru-chibi",
-      "name": "Yoru Chibi",
-      "description": "Yoru from Valorant as a chibi with spiky navy hair and blue streak, royal-blue bomber jacket with orange zip and skull patch, and orange-laced sneakers. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, trot carrying a dimensional rift orb overhead, dash with a rift trail, sprawl and sleep.",
+      "slug": "frieren-chibi",
+      "name": "Frieren Chibi",
+      "description": "Frieren from Frieren: Beyond Journey's End as a sleepy deadpan chibi elf mage with very long silver-white twin tails, pointy elf ears, red teardrop earrings and a white-and-gold mage dress. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, cast flower-field magic, trot carrying her staff overhead, read a grimoire, sprawl and sleep hugging a treasure chest.",
       "author": {
         "name": "Abhay Tomar",
         "url": "https://github.com/eAbhay"
       },
       "character": {
-        "name": "Yoru",
-        "source": "Valorant",
-        "rightsHolder": "Riot Games",
+        "name": "Frieren",
+        "source": "Frieren: Beyond Journey's End",
+        "rightsHolder": "Kanehito Yamada / Tsukasa Abe / Shogakukan",
         "original": false
       },
       "licence": {
         "name": "Unofficial fan work, non-commercial",
         "basis": "fan-work-policy"
       },
-      "attribution": "Unofficial fan-made pack by Abhay Tomar. Yoru and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.0",
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Frieren: Beyond Journey's End belongs to Kanehito Yamada, Tsukasa Abe and Shogakukan. Not affiliated with or endorsed by them.",
+      "version": "1.0.2",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -82,14 +82,511 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/frieren-chibi-v1.0.2/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/frieren-chibi-v1.0.2/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/frieren-chibi-v1.0.2/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.0/Yoru-Chibi.zip",
-        "sha256": "06062c5a463c393f0476378b80c225a5c7bfb81b79640fce2fb53cc85bd8638a",
-        "sizeBytes": 1838543
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/frieren-chibi-v1.0.2/Frieren-Chibi.zip",
+        "sha256": "a5e56fc4a63c67c154feb9fe00cccabed9d2e76f1d21c5594b82ee24c5fdbd72",
+        "sizeBytes": 2496022
+      },
+      "tags": [
+        "frieren",
+        "frieren-beyond-journeys-end",
+        "chibi",
+        "anime",
+        "elf",
+        "mage"
+      ],
+      "publishedAt": "2026-12-22T17:07:36Z",
+      "updatedAt": "2026-12-23T14:45:05Z"
+    },
+    {
+      "schemaVersion": 1,
+      "slug": "pikachu",
+      "name": "Pikachu",
+      "description": "Pikachu from Pokemon as a chubby quadruped Shimeji with black-tipped ears, red cheek pouches and a lightning-bolt tail. Full 46-frame pack: trot, climb walls and ceilings, sit on window edges, carry a Poke Ball, Thunderbolt jump, Quick Attack dash, cheek-rub charge, sprawl and curled sleep hugging a ketchup bottle. Declares scale 0.75 so it renders smaller than humanoid pets.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Pikachu",
+        "source": "Pokemon",
+        "rightsHolder": "Nintendo / Creatures Inc. / GAME FREAK inc.",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Pokemon and Pikachu belong to Nintendo / Creatures Inc. / GAME FREAK inc. Not affiliated with or endorsed by Nintendo, Creatures Inc. or GAME FREAK inc.",
+      "version": "1.0.2",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/Pikachu.zip",
+        "sha256": "7806297e4041f6a01a1591fd3ba24592e3b9fd8341dd963f5f64140c898e5324",
+        "sizeBytes": 1740959
+      },
+      "tags": [
+        "pikachu",
+        "pokemon",
+        "quadruped",
+        "anime",
+        "game"
+      ],
+      "publishedAt": "2026-12-22T16:57:44Z",
+      "updatedAt": "2026-12-23T14:45:20Z"
+    },
+    {
+      "schemaVersion": 1,
+      "slug": "luffy-chibi",
+      "name": "Luffy Chibi",
+      "description": "Monkey D. Luffy from One Piece as a chibi with messy black hair under his straw hat with red band, scar under his left eye, red open shirt, blue shorts with white fur trim, yellow sash and sandals. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, jump with a stretched rubber arm, trot carrying a big meat-on-a-bone overhead, dash with a rubber arm trailing behind, sprawl asleep with a snot bubble, and sleep curled up hugging the meat bone with his hat over his face.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Monkey D. Luffy",
+        "source": "One Piece",
+        "rightsHolder": "Eiichiro Oda / Shueisha",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Monkey D. Luffy and One Piece belong to Eiichiro Oda / Shueisha. Not affiliated with or endorsed by Eiichiro Oda or Shueisha.",
+      "version": "1.0.4",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/luffy-chibi-v1.0.4/Luffy-Chibi.zip",
+        "sha256": "5a271e10a04d62724b903cba8a4e466db3d536e6560bc3900d596ce327f2a564",
+        "sizeBytes": 2344242
+      },
+      "tags": [
+        "luffy",
+        "monkey-d-luffy",
+        "one-piece",
+        "straw-hat",
+        "chibi",
+        "anime"
+      ],
+      "publishedAt": "2026-12-22T16:46:57Z",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "schemaVersion": 1,
+      "slug": "anya-chibi",
+      "name": "Anya Chibi",
+      "description": "Anya Forger from Spy x Family as an extra-chibi with shoulder-length pink hair, black horn-shaped hair ornaments and her black Eden Academy uniform dress with gold trim and red ribbon. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, jump with sparkles and starry eyes, trot carrying a bag of peanuts overhead, spill peanuts, dash with a pink motion trail, mind-reading sparkle pose, smug sit, and sleep curled up hugging her Chimera plush.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Anya Forger",
+        "source": "Spy x Family",
+        "rightsHolder": "Tatsuya Endo / Shueisha",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Anya Forger and Spy x Family belong to Tatsuya Endo / Shueisha. Not affiliated with or endorsed by Tatsuya Endo or Shueisha.",
+      "version": "1.0.4",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/anya-chibi-v1.0.4/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/anya-chibi-v1.0.4/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/anya-chibi-v1.0.4/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/anya-chibi-v1.0.4/Anya-Chibi.zip",
+        "sha256": "d2a96eb1b1dce766f319e463034f7bcf7984c2373564aff91644af09139d6479",
+        "sizeBytes": 2235816
+      },
+      "tags": [
+        "anya",
+        "anya-forger",
+        "spy-x-family",
+        "chibi",
+        "anime"
+      ],
+      "publishedAt": "2026-12-22T16:38:14Z",
+      "updatedAt": "2026-12-23T14:45:05Z"
+    },
+    {
+      "schemaVersion": 1,
+      "slug": "gojo-chibi",
+      "name": "Gojo Chibi",
+      "description": "Gojo Satoru from Jujutsu Kaisen as a chibi with tall spiky white hair, black blindfold and dark navy-black high-collar Jujutsu High uniform. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, jump with a purple Hollow Purple orb, trot carrying a blue orb overhead, dash with a blue energy trail, lift his blindfold to reveal bright blue Six Eyes, sprawl and sleep hugging a kikufuku sweet bag.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Gojo Satoru",
+        "source": "Jujutsu Kaisen",
+        "rightsHolder": "Gege Akutami / Shueisha",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Gojo Satoru and Jujutsu Kaisen belong to Gege Akutami / Shueisha. Not affiliated with or endorsed by Gege Akutami or Shueisha.",
+      "version": "1.0.4",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/Gojo-Chibi.zip",
+        "sha256": "b6913c37379ec1f67f2af26b6c157984ba345528342fd457ec9416efef56d42c",
+        "sizeBytes": 1633272
+      },
+      "tags": [
+        "gojo",
+        "gojo-satoru",
+        "jujutsu-kaisen",
+        "chibi",
+        "anime"
+      ],
+      "publishedAt": "2026-12-22T16:27:19Z",
+      "updatedAt": "2026-12-23T14:45:05Z"
+    },
+    {
+      "schemaVersion": 1,
+      "slug": "yoru-chibi",
+      "name": "Yoru Chibi",
+      "description": "Yoru from Valorant as a chibi with spiky navy hair and blue streak, royal-blue bomber jacket with orange zip and skull patch, and orange-laced sneakers. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, trot carrying a dimensional rift orb overhead, dash with a rift trail, sprawl and sleep.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Yoru",
+        "source": "Valorant",
+        "rightsHolder": "Riot Games",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Yoru and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+      "version": "1.0.3",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/yoru-chibi-v1.0.3/Yoru-Chibi.zip",
+        "sha256": "5e5234f0b8b1fa7ae5a6dd494189d7e72ebfec30425e6520bb7063df729aaa45",
+        "sizeBytes": 1823537
       },
       "tags": [
         "yoru",
@@ -99,7 +596,7 @@
         "game"
       ],
       "publishedAt": "2026-12-22T11:00:39Z",
-      "updatedAt": "2026-12-22T11:00:39Z"
+      "updatedAt": "2026-12-23T14:45:00Z"
     },
     {
       "schemaVersion": 1,
@@ -121,7 +618,7 @@
         "basis": "fan-work-policy"
       },
       "attribution": "Unofficial fan-made pack by Abhay Tomar. Neon and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.0",
+      "version": "1.0.5",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -181,14 +678,14 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.0/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.0/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.0/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.5/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.5/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.5/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.0/Neon-Chibi.zip",
-        "sha256": "c2862403aed735c1f1d47aca7e9ab01a2e0176dd44263ef86e8c02927a77c155",
-        "sizeBytes": 2307105
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/neon-chibi-v1.0.5/Neon-Chibi.zip",
+        "sha256": "c6221fcecdebc64f30fbfaa8026f293285be861b07274681baf329d84cd4f136",
+        "sizeBytes": 2284122
       },
       "tags": [
         "neon",
@@ -198,7 +695,7 @@
         "game"
       ],
       "publishedAt": "2026-12-22T10:48:25Z",
-      "updatedAt": "2026-12-22T10:48:25Z"
+      "updatedAt": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -220,7 +717,7 @@
         "basis": "fan-work-policy"
       },
       "attribution": "Unofficial fan-made pack by Abhay Tomar. Gekko, Wingman, Dizzy, Mosh and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -280,14 +777,14 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.1/Gekko-Chibi.zip",
-        "sha256": "4ec48dcf63bfd0d35d81f2390a71c7e00960e21798d1c99535c82526329de006",
-        "sizeBytes": 1846854
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gekko-chibi-v1.0.3/Gekko-Chibi.zip",
+        "sha256": "174f3b20a1e11a1934b777e3bdb533bedbe6ff4423e97964bc8924fd497ba789",
+        "sizeBytes": 1847710
       },
       "tags": [
         "gekko",
@@ -300,7 +797,7 @@
         "game"
       ],
       "publishedAt": "2026-12-22T10:36:46Z",
-      "updatedAt": "2026-12-22T11:01:07Z"
+      "updatedAt": "2026-12-23T22:21:28Z"
     },
     {
       "schemaVersion": 1,
@@ -322,7 +819,7 @@
         "basis": "fan-work-policy"
       },
       "attribution": "Unofficial fan-made pack by Abhay Tomar. Chamber and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.1",
+      "version": "1.0.4",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -382,14 +879,14 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.4/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.4/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.4/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.1/Chamber-Chibi.zip",
-        "sha256": "f889f58631e7d2ca53f77bfe6c94f9ef6c619ba884adbedc6ab90de0e2ec9199",
-        "sizeBytes": 1786776
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/chamber-chibi-v1.0.4/Chamber-Chibi.zip",
+        "sha256": "316cb03656c7bcf152c99d217ff1337cf1f4818e21128c12c257facf4538197c",
+        "sizeBytes": 1774974
       },
       "tags": [
         "chamber",
@@ -399,7 +896,7 @@
         "game"
       ],
       "publishedAt": "2026-12-22T10:25:09Z",
-      "updatedAt": "2026-12-22T11:06:32Z"
+      "updatedAt": "2026-12-23T14:45:05Z"
     },
     {
       "schemaVersion": 1,
@@ -421,7 +918,7 @@
         "basis": "fan-work-policy"
       },
       "attribution": "Unofficial fan-made pack by Abhay Tomar. Reyna and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.1",
+      "version": "1.0.4",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -481,14 +978,14 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/Reyna-Chibi.zip",
-        "sha256": "f2297000a77f86d5212223d399105168f817074c508b3ad0f2be0aa1169017ca",
-        "sizeBytes": 2129610
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/Reyna-Chibi.zip",
+        "sha256": "dfb67988ae2a35a81d9d72d622b44d5708110c93bef59bc0d086b44e93d5c884",
+        "sizeBytes": 2114038
       },
       "tags": [
         "reyna",
@@ -498,7 +995,7 @@
         "game"
       ],
       "publishedAt": "2026-12-22T08:31:29Z",
-      "updatedAt": "2026-12-22T11:10:26Z"
+      "updatedAt": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -520,7 +1017,7 @@
         "basis": "fan-work-policy"
       },
       "attribution": "Unofficial fan-made pack by Abhay Tomar. Killjoy and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.0",
+      "version": "1.0.3",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -580,14 +1077,14 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/Killjoy-Chibi.zip",
-        "sha256": "7cade1487872d3e75f4326f04d65bc4ee20e52ea32b6f6a1b71ca1d6cb8e0b18",
-        "sizeBytes": 2012821
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/Killjoy-Chibi.zip",
+        "sha256": "0438d78aa24bddc48378671b62b0f92056d0fe019314ea97bbbbf95d03e3e020",
+        "sizeBytes": 1999434
       },
       "tags": [
         "killjoy",
@@ -597,7 +1094,7 @@
         "game"
       ],
       "publishedAt": "2026-12-21T22:21:59Z",
-      "updatedAt": "2026-12-21T22:21:59Z"
+      "updatedAt": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -619,7 +1116,7 @@
         "basis": "fan-work-policy"
       },
       "attribution": "Unofficial fan-made pack by Abhay Tomar. Sage and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.0",
+      "version": "1.0.4",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -679,14 +1176,14 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.0/Sage-Chibi.zip",
-        "sha256": "aa1f2ccbd774d35a337c2cf95663c9c944bda458841f57ad937c97dd5680c38b",
-        "sizeBytes": 2068952
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/sage-chibi-v1.0.4/Sage-Chibi.zip",
+        "sha256": "835f101e653838969ba61eb0a8c825b3e95858843fba66f64342c2540cae06f3",
+        "sizeBytes": 2055520
       },
       "tags": [
         "sage",
@@ -696,7 +1193,7 @@
         "game"
       ],
       "publishedAt": "2026-12-21T19:40:56Z",
-      "updatedAt": "2026-12-21T19:40:56Z"
+      "updatedAt": "2026-12-23"
     },
     {
       "schemaVersion": 1,
@@ -718,7 +1215,7 @@
         "basis": "fan-work-policy"
       },
       "attribution": "Unofficial fan-made pack by Abhay Tomar. Jett and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "frameSize": {
         "width": 256,
         "height": 256
@@ -778,14 +1275,14 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/Jett-Chibi.zip",
-        "sha256": "3e537404225b7c35314535b355acdf7c50d633ecf2449d622f4bdb52477fcc83",
-        "sizeBytes": 2222760
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/Jett-Chibi.zip",
+        "sha256": "d91a0b65016aa8213c609dbe2af5d0e7fc5f706414dfb2a7aad390f3dd135a13",
+        "sizeBytes": 2218364
       },
       "tags": [
         "jett",
@@ -795,112 +1292,13 @@
         "game"
       ],
       "publishedAt": "2026-12-21T19:10:26Z",
-      "updatedAt": "2026-12-21T19:10:26Z"
+      "updatedAt": "2026-12-23T14:48:15Z"
     },
     {
       "schemaVersion": 1,
       "slug": "omen-chibi",
       "name": "Omen Chibi",
       "description": "Omen from Valorant as a chibi in a lavender-purple hood and cloak, three glowing cyan slits in a black face void. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, sprawl and sleep.",
-      "author": {
-        "name": "Abhay Tomar",
-        "url": "https://github.com/eAbhay"
-      },
-      "character": {
-        "name": "Omen",
-        "source": "Valorant",
-        "rightsHolder": "Riot Games",
-        "original": false
-      },
-      "licence": {
-        "name": "Unofficial fan work, non-commercial",
-        "basis": "fan-work-policy"
-      },
-      "attribution": "Unofficial fan-made pack by Abhay Tomar. Omen and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-      "version": "1.0.0",
-      "frameSize": {
-        "width": 256,
-        "height": 256
-      },
-      "frames": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43,
-        44,
-        45,
-        46
-      ],
-      "capabilities": {
-        "climb": true,
-        "ceiling": true,
-        "sit": true,
-        "sleep": true
-      },
-      "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/preview-contact-sheet-full.png"
-      },
-      "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.0/Omen-Chibi.zip",
-        "sha256": "4c2e0beed9257af5ce597931d427546ac10bd168aa8c17d409cce76d5f9c6d0e",
-        "sizeBytes": 2152769
-      },
-      "tags": [
-        "omen",
-        "valorant",
-        "chibi",
-        "anime",
-        "game"
-      ],
-      "publishedAt": "2026-12-21T19:02:47Z",
-      "updatedAt": "2026-12-21T19:02:47Z"
-    },
-    {
-      "schemaVersion": 1,
-      "slug": "omen-cat",
-      "name": "Omen Cat",
-      "description": "Omen from Valorant as a black cat in a purple hood and cape, with a ball of wool in his sit pose. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, sprawl and sleep.",
       "author": {
         "name": "Abhay Tomar",
         "url": "https://github.com/eAbhay"
@@ -976,14 +1374,113 @@
         "sleep": true
       },
       "preview": {
-        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/preview.png",
-        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/preview.gif",
-        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/preview-contact-sheet-full.png"
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.2/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.2/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.2/preview-contact-sheet-full.png"
       },
       "download": {
-        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.2/Omen-Cat.zip",
-        "sha256": "383c34228bb3a8516c5ba554b3053cc1cb9e3c68d1b10bd94745a96f7f6bd059",
-        "sizeBytes": 1874276
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-chibi-v1.0.2/Omen-Chibi.zip",
+        "sha256": "2382efc4c59f90a1be02bb960ddaecca0f5bcd15579a86a45f2b30af67293ad1",
+        "sizeBytes": 2147567
+      },
+      "tags": [
+        "omen",
+        "valorant",
+        "chibi",
+        "anime",
+        "game"
+      ],
+      "publishedAt": "2026-12-21T19:02:47Z",
+      "updatedAt": "2026-12-23T14:45:00Z"
+    },
+    {
+      "schemaVersion": 1,
+      "slug": "omen-cat",
+      "name": "Omen Cat",
+      "description": "Omen from Valorant as a black cat in a purple hood and cape, with a ball of wool in his sit pose. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, sprawl and sleep.",
+      "author": {
+        "name": "Abhay Tomar",
+        "url": "https://github.com/eAbhay"
+      },
+      "character": {
+        "name": "Omen",
+        "source": "Valorant",
+        "rightsHolder": "Riot Games",
+        "original": false
+      },
+      "licence": {
+        "name": "Unofficial fan work, non-commercial",
+        "basis": "fan-work-policy"
+      },
+      "attribution": "Unofficial fan-made pack by Abhay Tomar. Omen and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
+      "version": "1.0.4",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "capabilities": {
+        "climb": true,
+        "ceiling": true,
+        "sit": true,
+        "sleep": true
+      },
+      "preview": {
+        "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/preview.png",
+        "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/preview.gif",
+        "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/preview-contact-sheet-full.png"
+      },
+      "download": {
+        "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/omen-cat-v1.0.4/Omen-Cat.zip",
+        "sha256": "8c72b14a884e755e4d511d0d18c8990260ed885001b68160bef1092df5399d11",
+        "sizeBytes": 1879661
       },
       "tags": [
         "omen",
@@ -993,7 +1490,7 @@
         "game"
       ],
       "publishedAt": "2026-12-21T14:50:08Z",
-      "updatedAt": "2026-12-21T20:20:36Z"
+      "updatedAt": "2026-12-23T14:45:20Z"
     }
   ]
 }

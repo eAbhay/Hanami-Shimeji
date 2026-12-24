@@ -18,7 +18,7 @@
     "basis": "fan-work-policy"
   },
   "attribution": "Unofficial fan-made pack by Abhay Tomar. Jett and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "frameSize": {
     "width": 256,
     "height": 256
@@ -78,14 +78,14 @@
     "sleep": true
   },
   "preview": {
-    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview.png",
-    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview.gif",
-    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/preview-contact-sheet-full.png"
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/preview-contact-sheet-full.png"
   },
   "download": {
-    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.0/Jett-Chibi.zip",
-    "sha256": "3e537404225b7c35314535b355acdf7c50d633ecf2449d622f4bdb52477fcc83",
-    "sizeBytes": 2222760
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/jett-chibi-v1.0.2/Jett-Chibi.zip",
+    "sha256": "d91a0b65016aa8213c609dbe2af5d0e7fc5f706414dfb2a7aad390f3dd135a13",
+    "sizeBytes": 2218364
   },
   "tags": [
     "jett",
@@ -95,5 +95,5 @@
     "game"
   ],
   "publishedAt": "2026-12-21T19:10:26Z",
-  "updatedAt": "2026-12-21T19:10:26Z"
+  "updatedAt": "2026-12-23T14:48:15Z"
 }

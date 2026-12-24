@@ -80,3 +80,16 @@ bytes, sha256
 `e672b61148cc43cf71b957d68476536c359d067187a998da9a3a41c8262da63c`.
 `validate_catalog.py` currently reports jett-chibi missing from
 catalogue — expected until publish step rebuilds it after approval.
+
+## v1.0.1 walk-phase fix (2026-12-23)
+
+Owner audit: old shime2/3 were near-identical same phase (near arm back,
+far arm forward, same stride) — not contralateral. Regenerated matched
+pair (`src/pose-fix-walk-shime{2,3}.webp`, processed by
+`src/process_frames_walkfix2.py`; old frames backed up as
+`src/frames/shime{2,3}-pre-walkfix2.png`). shime2 near leg + far arm
+forward, far leg + near arm back (sash up); shime3 opposite (sash down);
+far limbs darker shaded. Height 209px = shime1, centre-x 128, baseline
+y=256. ZIP 2,218,341 bytes, sha256
+6b6903bce297f29a8630a40fa0b00afbdc1721ff605a78e3362fc442485d57cd,
+`validate_pack.py --full` passes.

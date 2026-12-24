@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "pikachu",
+  "name": "Pikachu",
+  "description": "Pikachu from Pokemon as a chubby quadruped Shimeji with black-tipped ears, red cheek pouches and a lightning-bolt tail. Full 46-frame pack: trot, climb walls and ceilings, sit on window edges, carry a Poke Ball, Thunderbolt jump, Quick Attack dash, cheek-rub charge, sprawl and curled sleep hugging a ketchup bottle. Declares scale 0.75 so it renders smaller than humanoid pets.",
+  "author": {
+    "name": "Abhay Tomar",
+    "url": "https://github.com/eAbhay"
+  },
+  "character": {
+    "name": "Pikachu",
+    "source": "Pokemon",
+    "rightsHolder": "Nintendo / Creatures Inc. / GAME FREAK inc.",
+    "original": false
+  },
+  "licence": {
+    "name": "Unofficial fan work, non-commercial",
+    "basis": "fan-work-policy"
+  },
+  "attribution": "Unofficial fan-made pack by Abhay Tomar. Pokemon and Pikachu belong to Nintendo / Creatures Inc. / GAME FREAK inc. Not affiliated with or endorsed by Nintendo, Creatures Inc. or GAME FREAK inc.",
+  "version": "1.0.2",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "capabilities": {
+    "climb": true,
+    "ceiling": true,
+    "sit": true,
+    "sleep": true
+  },
+  "preview": {
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/preview-contact-sheet-full.png"
+  },
+  "download": {
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/pikachu-v1.0.2/Pikachu.zip",
+    "sha256": "7806297e4041f6a01a1591fd3ba24592e3b9fd8341dd963f5f64140c898e5324",
+    "sizeBytes": 1740959
+  },
+  "tags": [
+    "pikachu",
+    "pokemon",
+    "quadruped",
+    "anime",
+    "game"
+  ],
+  "publishedAt": "2026-12-22T16:57:44Z",
+  "updatedAt": "2026-12-23T14:45:20Z"
+}

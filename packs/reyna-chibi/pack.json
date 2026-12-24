@@ -18,7 +18,7 @@
     "basis": "fan-work-policy"
   },
   "attribution": "Unofficial fan-made pack by Abhay Tomar. Reyna and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-  "version": "1.0.1",
+  "version": "1.0.4",
   "frameSize": {
     "width": 256,
     "height": 256
@@ -78,14 +78,14 @@
     "sleep": true
   },
   "preview": {
-    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/preview.png",
-    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/preview.gif",
-    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/preview-contact-sheet-full.png"
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/preview-contact-sheet-full.png"
   },
   "download": {
-    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.1/Reyna-Chibi.zip",
-    "sha256": "f2297000a77f86d5212223d399105168f817074c508b3ad0f2be0aa1169017ca",
-    "sizeBytes": 2129610
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/reyna-chibi-v1.0.4/Reyna-Chibi.zip",
+    "sha256": "dfb67988ae2a35a81d9d72d622b44d5708110c93bef59bc0d086b44e93d5c884",
+    "sizeBytes": 2114038
   },
   "tags": [
     "reyna",
@@ -95,5 +95,5 @@
     "game"
   ],
   "publishedAt": "2026-12-22T08:31:29Z",
-  "updatedAt": "2026-12-22T11:10:26Z"
+  "updatedAt": "2026-12-23"
 }

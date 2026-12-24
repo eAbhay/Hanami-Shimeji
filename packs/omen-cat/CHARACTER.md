@@ -251,3 +251,16 @@ plus preview assets; catalogue entry in `pack.json` / `data/catalog.json`.
   a23807d988f9a99958a43759beb4b9da751867f7fd803a730dafc74db169e726,
   `validate_pack.py --full` passes. pack.json bumped to 1.0.1 with
   `omen-cat-v1.0.1` release URLs.
+
+## v1.0.3 walk-phase fix (2026-12-23)
+
+shime2/shime3 regenerated as a matched pair (`src/pose-fix-walk-shime2-3.webp`,
+processed by `src/process_frames_walkfix2.py`; old frames backed up as
+`src/frames/shime{2,3}-pre-walkfix2.png`). Opposite diagonal trot phases:
+shime2 front-near + back-far forward, front-far + back-near back (cape
+lifted/streaming high, tail raised); shime3 opposite diagonal (cape low
+sweeping, tail low). Far legs lighter blue-grey so the diagonal reads at
+thumbnail size. Same visible height as shime1 (167px), centre-x 128,
+baseline y=256, scale 0.4 kept. ZIP 1,879,644 bytes, sha256
+82b5379f44ae73a9ad476c709ba4ca95ccb716a1770528a531119218ea22b5de,
+`validate_pack.py --full` passes.

@@ -18,7 +18,7 @@
     "basis": "fan-work-policy"
   },
   "attribution": "Unofficial fan-made pack by Abhay Tomar. Killjoy and Valorant are trademarks of Riot Games, Inc. Not affiliated with or endorsed by Riot Games.",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "frameSize": {
     "width": 256,
     "height": 256
@@ -78,14 +78,14 @@
     "sleep": true
   },
   "preview": {
-    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/preview.png",
-    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/preview.gif",
-    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/preview-contact-sheet-full.png"
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/preview-contact-sheet-full.png"
   },
   "download": {
-    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.0/Killjoy-Chibi.zip",
-    "sha256": "7cade1487872d3e75f4326f04d65bc4ee20e52ea32b6f6a1b71ca1d6cb8e0b18",
-    "sizeBytes": 2012821
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/killjoy-chibi-v1.0.3/Killjoy-Chibi.zip",
+    "sha256": "0438d78aa24bddc48378671b62b0f92056d0fe019314ea97bbbbf95d03e3e020",
+    "sizeBytes": 1999434
   },
   "tags": [
     "killjoy",
@@ -95,5 +95,5 @@
     "game"
   ],
   "publishedAt": "2026-12-21T22:21:59Z",
-  "updatedAt": "2026-12-21T22:21:59Z"
+  "updatedAt": "2026-12-23"
 }

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "gojo-chibi",
+  "name": "Gojo Chibi",
+  "description": "Gojo Satoru from Jujutsu Kaisen as a chibi with tall spiky white hair, black blindfold and dark navy-black high-collar Jujutsu High uniform. Full 46-frame Shimeji pack: walk, climb walls and ceilings, sit on window edges, jump with a purple Hollow Purple orb, trot carrying a blue orb overhead, dash with a blue energy trail, lift his blindfold to reveal bright blue Six Eyes, sprawl and sleep hugging a kikufuku sweet bag.",
+  "author": {
+    "name": "Abhay Tomar",
+    "url": "https://github.com/eAbhay"
+  },
+  "character": {
+    "name": "Gojo Satoru",
+    "source": "Jujutsu Kaisen",
+    "rightsHolder": "Gege Akutami / Shueisha",
+    "original": false
+  },
+  "licence": {
+    "name": "Unofficial fan work, non-commercial",
+    "basis": "fan-work-policy"
+  },
+  "attribution": "Unofficial fan-made pack by Abhay Tomar. Gojo Satoru and Jujutsu Kaisen belong to Gege Akutami / Shueisha. Not affiliated with or endorsed by Gege Akutami or Shueisha.",
+  "version": "1.0.4",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "capabilities": {
+    "climb": true,
+    "ceiling": true,
+    "sit": true,
+    "sleep": true
+  },
+  "preview": {
+    "image": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/preview.png",
+    "animation": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/preview.gif",
+    "contactSheet": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/preview-contact-sheet-full.png"
+  },
+  "download": {
+    "url": "https://github.com/eAbhay/Hanami-Shimeji/releases/download/gojo-chibi-v1.0.4/Gojo-Chibi.zip",
+    "sha256": "b6913c37379ec1f67f2af26b6c157984ba345528342fd457ec9416efef56d42c",
+    "sizeBytes": 1633272
+  },
+  "tags": [
+    "gojo",
+    "gojo-satoru",
+    "jujutsu-kaisen",
+    "chibi",
+    "anime"
+  ],
+  "publishedAt": "2026-12-22T16:27:19Z",
+  "updatedAt": "2026-12-23T14:45:05Z"
+}

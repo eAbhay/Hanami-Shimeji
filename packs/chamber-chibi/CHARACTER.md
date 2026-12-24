@@ -128,3 +128,13 @@ Validation: `validate_pack.py --full` OK (46 frames, 256×256,
 climb/ceiling/sit/sleep, custom mapping warning). v1.0.1 ZIP
 1,786,776 bytes, sha256
 `eea0548b9d7ffa46c65142b178c08e7a66bbef0c542a3080d52e6ceaadb56875`.
+
+Walk fix 2026-12-23 (v1.0.3): shime3 duplicated shime2's stride phase;
+redrawn opposite phase (camera-side tattoo arm forward, far leg forward,
+far arm back, camera-side leg toe-off back; strict side profile facing
+left, bbox 80,47–176,256 matching shime2, fringe 0px) from
+`src/pose-fix-shime3-walk.webp` via `src/process_walkfix.py`. Old frame
+backed up as `src/frames/shime3-pre-walkfix.png`. Rebuild order now
+process_frames.py → process_revision.py → process_walkfix.py →
+build_pack.py. ZIP 1,771,630 bytes, sha256
+`f7e4fee7220b591aad16d68f38a704d702887a82a68b8a9749d3a355ac475600`.
