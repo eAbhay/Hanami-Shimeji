@@ -153,7 +153,7 @@ function setupPlayer(pack) {
 
   function syncPlayButton() {
     playButton.disabled = !state.action;
-    playButton.textContent = state.paused ? '▶ Play' : '⏸ Pause';
+    playButton.innerHTML = state.paused ? '▶ <span>Play</span>' : '⏸ <span>Pause</span>';
     playButton.setAttribute('aria-pressed', String(state.paused));
   }
 
@@ -162,6 +162,58 @@ function setupPlayer(pack) {
     if (!button) return;
     if (button.dataset.action === 'preview') backToPreview(); else play(button.dataset.action);
   });
+
+  // ---- tabs (Move / Rest / Wall / Fun) ------------------------------------
+  const tabs = [...root.querySelectorAll('[role="tab"]')];
+  const panels = [...root.querySelectorAll('[role="tabpanel"]')];
+  const showTab = (id, focus = false) => {
+    tabs.forEach((t) => { const on = t.dataset.tab === id; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; if (on && focus) t.focus(); });
+    panels.forEach((panel) => { panel.hidden = panel.dataset.panel !== id; });
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => showTab(t.dataset.tab)));
+  root.querySelector('[role="tablist"]').addEventListener('keydown', (event) => {
+    const i = tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true');
+    if (event.key === 'ArrowRight') { event.preventDefault(); showTab(tabs[(i + 1) % tabs.length].dataset.tab, true); }
+    if (event.key === 'ArrowLeft') { event.preventDefault(); showTab(tabs[(i - 1 + tabs.length) % tabs.length].dataset.tab, true); }
+  });
+
+  // ---- prev / next action, keyboard shortcuts ------------------------------
+  const playable = buttons.filter((b) => b.dataset.action !== 'preview' && !b.disabled);
+  const stepAction = (delta) => {
+    if (!playable.length) return;
+    const i = playable.findIndex((b) => b.dataset.action === state.action?.id);
+    const next = playable[(i + delta + playable.length * 2) % playable.length];
+    showTab(next.closest('[role="tabpanel"]').dataset.panel);
+    play(next.dataset.action);
+    next.scrollIntoView({ block: 'nearest', behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+  };
+  root.querySelector('#prev-action').addEventListener('click', () => stepAction(-1));
+  root.querySelector('#next-action').addEventListener('click', () => stepAction(1));
+
+  // ---- let it loose on the whole page --------------------------------------
+  const looseButton = root.querySelector('#loose-toggle');
+  let loose = null;
+  const toggleLoose = () => {
+    if (loose) { loose.destroy(); loose = null; } else loose = window.HS.roamer({ slug: pack.slug, size: innerWidth < 620 ? 104 : 132, hint: 'Pick me up!' });
+    looseButton.setAttribute('aria-pressed', String(Boolean(loose)));
+  };
+  looseButton.addEventListener('click', toggleLoose);
+
+  const onKey = (event) => {
+    if (!root.isConnected) { document.removeEventListener('keydown', onKey); return; }
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    const target = event.target;
+    if (target.closest?.('input, select, textarea, [role="tablist"]')) return;
+    const key = event.key.toLowerCase();
+    if (key === 'arrowright') { event.preventDefault(); stepAction(1); }
+    else if (key === 'arrowleft') { event.preventDefault(); stepAction(-1); }
+    else if (key === ' ' && !(target.closest?.('button, a'))) { event.preventDefault(); playButton.click(); }
+    else if (key === 'f') { faceRight.checked = !faceRight.checked; applyFacing(); }
+    else if (key === 'r') toggleLoose();
+    else if (key === 'escape') backToPreview();
+    else if (['1', '2', '3', '4'].includes(key)) showTab(tabs[Number(key) - 1]?.dataset.tab ?? tabs[0].dataset.tab);
+  };
+  document.addEventListener('keydown', onKey);
 
   playButton.addEventListener('click', () => {
     if (!state.action) return;
@@ -193,41 +245,51 @@ function setupPlayer(pack) {
 
 /* ------------------------------------------------------------------ page */
 
+const TABS = [
+  { id: 'move', label: 'Move', icon: '🏃', groups: ['moving', 'air'] },
+  { id: 'rest', label: 'Rest', icon: '🛋️', groups: ['sitting', 'lying'] },
+  { id: 'wall', label: 'Wall', icon: '🧗', groups: ['climb'] },
+  { id: 'fun', label: 'Fun', icon: '🎉', groups: ['held', 'tricks'] },
+];
+const ICONS = {
+  stand: '🧍', walk: '🚶', run: '🏃', dash: '💨', carry: '📦', fall: '🪂', jump: '⤴️', bounce: '🏀',
+  sit: '🪑', lookup: '👀', sitidle1: '😒', sitidle2: '🦵', edge: '🪟',
+  sprawl: '🛌', creep: '🐛', flop: '🫠', sleep: '😴',
+  grabwall: '🧱', climbup: '⬆️', climbdown: '⬇️', walllook: '🔭', wallslide: '🛝', wallleap: '🦘', pullup: '💪', grabceiling: '🦇', climbceiling: '🕸️',
+  struggle: '😖', swing: '🎢', wave: '👋', fidget1: '🎲', fidget2: '🎯', fidget3: '🧩', fidget4: '🎈', fidget5: '✨',
+};
+
 function actionsHtml(pack) {
   const have = new Set((pack.frames ?? []).map(Number));
   const maxFrame = Math.max(46, ...have);
+  const byId = Object.fromEntries(groups.map((g) => [g.id, g]));
   const group = (g) => `
     <div class="action-group">
       <h3>${escapeHtml(g.label)}</h3>
       <div class="action-buttons">
         ${g.actions.map((a) => {
           const ok = a.frames.every((n) => have.has(n));
-          return `<button type="button" class="action-btn" data-action="${a.id}" aria-pressed="false"${ok ? '' : ' disabled title="This pack does not include the frames for this action"'}>${escapeHtml(a.label)}</button>`;
+          return `<button type="button" class="action-btn" data-action="${a.id}" aria-pressed="false"${ok ? '' : ' disabled title="This pack does not include the frames for this action"'}><span class="ico" aria-hidden="true">${ICONS[a.id] ?? '•'}</span>${escapeHtml(a.label)}</button>`;
         }).join('')}
       </div>
     </div>`;
   return `
     <section class="actions" aria-label="Actions this pet can perform">
       <div class="actions-head">
-        <div>
-          <h2>What it can do</h2>
-          <p class="action-caption" aria-live="polite"></p>
-        </div>
-        <div class="actions-tools">
-          <button type="button" class="action-btn" data-action="preview" aria-pressed="true">Preview</button>
-          <button type="button" class="action-btn" id="play-toggle" aria-pressed="false">⏸ Pause</button>
-          <label class="face-toggle"><input type="checkbox" id="face-right"> Face right</label>
-        </div>
+        <h2>What it can do</h2>
+        <p>Tap a move to watch it play. Every one is built from this pack's own frames.</p>
       </div>
-      <div class="action-groups">
-        ${groups.map(group).join('')}
+      <div class="tabs" role="tablist" aria-label="Kinds of action">
+        ${TABS.map((t, i) => `<button type="button" class="tab" role="tab" id="tab-${t.id}" data-tab="${t.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}"><span class="tab-ico" aria-hidden="true">${t.icon}</span>${t.label}</button>`).join('')}
       </div>
+      <button type="button" class="action-btn preview-btn" data-action="preview" aria-pressed="true"><span class="ico" aria-hidden="true">🎬</span>Preview (default loop)</button>
+      ${TABS.map((t, i) => `<div class="tab-panel" role="tabpanel" data-panel="${t.id}" aria-labelledby="tab-${t.id}"${i === 0 ? '' : ' hidden'}>${t.groups.map((id) => group(byId[id])).join('')}</div>`).join('')}
       <div class="frame-browser">
         <label for="frame-slider"><span>Step through all frames</span> <output id="frame-label">Frame 1</output></label>
         <input id="frame-slider" type="range" min="1" max="${maxFrame}" step="1" value="1">
       </div>
       <div class="download-row">
-        <a class="button primary" href="${escapeHtml(pack.download?.url)}" download>Download pack · ${formatBytes(pack.download?.sizeBytes)}</a>
+        <a class="button primary" href="${escapeHtml(pack.download?.url)}" download>⬇ Download pack · ${formatBytes(pack.download?.sizeBytes)}</a>
         <span>Hanami-ready ZIP, checked before it is listed</span>
       </div>
     </section>`;
@@ -253,14 +315,26 @@ function renderPack(pack, others) {
         <h1>${escapeHtml(pack.name)}</h1>
         <div class="chips">${capabilityChips(pack).map((chip) => `<span class="chip">${escapeHtml(chip)}</span>`).join('')}${tags}</div>
       </header>
+      <div class="player">
       <div class="detail-preview">
         <div class="stage-box" data-mode="gif">
           <div class="stage-world" aria-hidden="true"></div>
           <img class="stage-gif" src="${escapeHtml(image)}" alt="${escapeHtml(pack.name)} preview">
           <canvas class="stage-canvas" hidden role="img" aria-label="${escapeHtml(pack.name)} animation"></canvas>
         </div>
+        <p class="action-caption" aria-live="polite"></p>
+        <div class="dock" role="toolbar" aria-label="Playback controls">
+          <button type="button" id="prev-action" title="Previous move (←)" aria-label="Previous move">⏮</button>
+          <button type="button" id="play-toggle" aria-pressed="false">⏸ <span>Pause</span></button>
+          <button type="button" id="next-action" title="Next move (→)" aria-label="Next move">⏭</button>
+          <span class="dock-sep" aria-hidden="true"></span>
+          <label class="dock-toggle" title="Mirror the pet (F)"><input type="checkbox" id="face-right">↔ Flip</label>
+          <button type="button" id="loose-toggle" aria-pressed="false" title="Let it roam this whole page (R)">🐾 Roam</button>
+        </div>
+        <p class="kbd-hint"><kbd>←</kbd> <kbd>→</kbd> moves · <kbd>Space</kbd> pause · <kbd>F</kbd> flip · <kbd>R</kbd> roam the page · <kbd>1</kbd>–<kbd>4</kbd> tabs</p>
       </div>
       ${actionsHtml(pack)}
+      </div>
       <div class="detail-info">
         <h2>About this pack</h2>
         <p class="detail-desc">${escapeHtml(pack.description)}</p>

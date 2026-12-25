@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hanami Shimeji — desktop-pet pack catalogue</title>
   <meta name="description" content="Browse and download Shimeji desktop-pet packs made for Hanami.">
+  <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -19,65 +20,58 @@
         <a href="#how-it-works">How it works</a>
         <a href="#submissions">Submissions</a>
       </div>
+      <a class="nav-cta" href="https://eabhay.github.io/Hanami/" target="_blank" rel="noopener">Get Hanami <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens the Hanami website)</span></a>
     </nav>
 
     <div class="hero-grid">
       <div>
-        <p class="eyebrow">Desktop pets for Hanami</p>
-        <h1>Little companions, catalogued properly.</h1>
-        <p class="lede">Browse Shimeji packs made for Hanami's desktop pets: animated previews, artist credits, licence notes, capability badges and downloads that import without repair.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#catalogue">Browse packs</a>
-          <a class="button" href="#how-it-works">How creation works</a>
+        <p class="eyebrow reveal">🌸 Desktop pets for Hanami</p>
+        <h1 class="reveal" style="--i:1">Tiny <span class="kinetic" aria-live="off"><span class="word grad-text">companions</span></span> for your desktop.</h1>
+        <p class="lede reveal" style="--i:2">Browse Shimeji packs made for Hanami's desktop pets: animated previews, artist credits, licence notes and downloads that import without repair. Go on, pick one up.</p>
+        <div class="hero-actions reveal" style="--i:3">
+          <a class="button primary" href="#catalogue">Browse packs ✨</a>
+          <a class="button hanami" href="https://eabhay.github.io/Hanami/" target="_blank" rel="noopener">🌸 Get Hanami <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens the Hanami website)</span></a>
         </div>
-        <dl class="stats" aria-label="Catalogue statistics">
+        <dl class="stats reveal" style="--i:4" aria-label="Catalogue statistics">
           <div><dt id="stat-packs">0</dt><dd>published packs</dd></div>
-          <div><dt>46</dt><dd>classic frames</dd></div>
-          <div><dt>Hanami</dt><dd>native import</dd></div>
+          <div><dt>46</dt><dd>frames per pack</dd></div>
+          <div><dt>1-click</dt><dd>Hanami import</dd></div>
         </dl>
       </div>
 
-      <div class="stage" aria-label="Illustration of a desktop pet walking along a window">
-        <div class="window-bar"><span></span><span></span><span></span></div>
-        <div class="stage-sky">
+      <div class="stage-col reveal" style="--i:2">
+      <div class="stage" id="stage" aria-label="A desktop pet you can drag and throw">
+        <div class="window-bar"><span></span><span></span><span></span><em id="stage-name">Meet the pack</em></div>
+        <div class="stage-sky" id="stage-sky">
+          <div class="sun" aria-hidden="true"></div>
+          <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
           <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span>
           <span class="petal p4"></span><span class="petal p5"></span>
-          <div class="pet" aria-hidden="true">
-            <div class="pet-ear left"></div><div class="pet-ear right"></div>
-            <div class="pet-face"><span class="eye"></span><span class="eye"></span><span class="mouth"></span></div>
-            <div class="pet-body"></div><div class="pet-tail"></div>
-          </div>
+          <div class="stage-tools"><button class="chip-btn" id="shuffle-btn" type="button">🎲 Another pet</button></div>
           <div class="taskbar"><span></span><span></span><span></span><span class="wide"></span></div>
         </div>
+      </div>
+      <div class="stage-controls">
+        <button class="button" id="loose-btn" type="button" aria-pressed="false">🐾 Let the mascot loose</button>
+      </div>
       </div>
     </div>
   </header>
 
   <main>
     <section id="catalogue" class="section">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
           <p class="eyebrow">Glossary</p>
-          <h2>Pack catalogue</h2>
+          <h2>Pack <span class="grad-text">catalogue</span></h2>
         </div>
         <p>Every published pack is checked for Hanami import, frame completeness, credits and licence metadata before it appears here.</p>
       </div>
 
-      <form class="toolbar" id="toolbar">
+      <form class="toolbar reveal" id="toolbar" onsubmit="return false">
         <label class="search">
           <span>Search</span>
           <input id="search" type="search" placeholder="Character, series, author, tag…" autocomplete="off">
-        </label>
-        <label>
-          <span>Capability</span>
-          <select id="capability">
-            <option value="all">All packs</option>
-            <option value="climb">Climbs walls</option>
-            <option value="ceiling">Hangs from ceilings</option>
-            <option value="sit">Sits</option>
-            <option value="sleep">Sleeps</option>
-            <option value="full">Full 46 frames</option>
-          </select>
         </label>
         <label>
           <span>Sort</span>
@@ -87,6 +81,14 @@
             <option value="author">Author A–Z</option>
           </select>
         </label>
+        <div class="filter-chips" id="capability" role="group" aria-label="Filter by what the pet can do">
+          <button type="button" class="filter-chip" data-cap="all" aria-pressed="true">All packs</button>
+          <button type="button" class="filter-chip" data-cap="climb" aria-pressed="false">🧗 Climbs walls</button>
+          <button type="button" class="filter-chip" data-cap="ceiling" aria-pressed="false">🦇 Hangs from ceilings</button>
+          <button type="button" class="filter-chip" data-cap="sit" aria-pressed="false">🪑 Sits</button>
+          <button type="button" class="filter-chip" data-cap="sleep" aria-pressed="false">😴 Sleeps</button>
+          <button type="button" class="filter-chip" data-cap="full" aria-pressed="false">🎞️ Full 46 frames</button>
+        </div>
       </form>
 
       <p id="result-count" class="result-count" role="status"></p>
@@ -103,12 +105,12 @@
     </section>
 
     <section id="how-it-works" class="section split">
-      <div>
+      <div class="reveal">
         <p class="eyebrow">Creation</p>
-        <h2>Made privately, published carefully.</h2>
+        <h2>Made privately, <span class="grad-text">published carefully.</span></h2>
         <p>Anime and game-character packs are created through a private agentic workflow: lock a master reference, generate poses, clean and align frames, then validate the full 46-frame set. That keeps token costs and quality control with the owner instead of turning the public site into a generation machine.</p>
       </div>
-      <ol class="steps">
+      <ol class="steps reveal" style="--i:1">
         <li><strong>Character bible</strong><span>Silhouette, outfit, palette, accessories and never-change details.</span></li>
         <li><strong>Pose generation</strong><span>Stand, walk, fall, drag, sit, climb, ceiling, sleep and the classic extras.</span></li>
         <li><strong>Hanami validation</strong><span>Transparent PNGs, shared canvas, anchors, required frames and import test.</span></li>
@@ -116,7 +118,8 @@
       </ol>
     </section>
 
-    <section id="submissions" class="section callout">
+    <div class="callout-wrap">
+    <section id="submissions" class="callout reveal">
       <div>
         <p class="eyebrow">Submissions</p>
         <h2>Uploads will be moderated.</h2>
@@ -124,14 +127,16 @@
       </div>
       <a class="button" href="https://github.com/eAbhay/Hanami-Shimeji/blob/main/docs/SUBMISSIONS.md">Read the submission policy</a>
     </section>
+    </div>
   </main>
 
   <footer>
-    <span>Hanami Shimeji</span>
+    <span>Hanami Shimeji · <a href="https://eabhay.github.io/Hanami/" target="_blank" rel="noopener">Hanami app</a></span>
     <span>Packs belong to their creators and rights holders. Check each pack's licence before sharing.</span>
   </footer>
 
   <script src="assets/shared.js"></script>
+  <script src="assets/roamer.js"></script>
   <script src="assets/season.js" defer></script>
   <script src="assets/app.js" defer></script>
 </body>

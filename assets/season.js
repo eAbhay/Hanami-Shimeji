@@ -195,7 +195,7 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
     for (const p of parts) step(p, dt);
-    const dark = darkQuery.matches;
+    const dark = document.documentElement.dataset.theme === 'dark';
     if (season === 'winter') drawSnow(dark);
     else if (season === 'spring') drawPetals();
     else if (season === 'autumn') drawLeaves();
@@ -243,7 +243,7 @@
 
   let resizeTimer = 0;
   window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(resize, 150); });
-  darkQuery.addEventListener?.('change', start);
+  window.addEventListener('hs-theme', start);
   motionQuery.addEventListener?.('change', start);
 
   document.documentElement.dataset.season = season;
